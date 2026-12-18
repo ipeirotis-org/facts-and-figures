@@ -279,3 +279,35 @@ See `evals/README.md` for the target table and grading caveats.
 ## License
 
 MIT
+
+<a name="claude-code-benchmark"></a>
+
+**Claude Code benchmark: facts-and-figures**
+
+Opus 5.5 and Sonnet 5.5 each reviewed the same **20 full papers** once with the skill and once without it: **80 reviews** in total. The papers contained **200 planted errors**: 24 in text, 82 in tables, and 94 in graphs. Both conditions received the same prompt:
+
+> Check code-generated numbers, tables and graphs. List errors and regenerate incorrect tables or graphs.
+
+An error was **missed** if Claude did not flag it. A **wrong fix** includes flagging an error without giving a fix.
+
+[Modified papers and original publications](evals/full-paper-benchmark/papers/README.md) · [Answer key](evals/full-paper-benchmark/answer-key.json) · [Per-paper Claude results](evals/full-paper-benchmark/claude-results.csv)
+
+| Measure | Opus 5.5 with skill | Opus 5.5 without skill | Sonnet 5.5 with skill | Sonnet 5.5 without skill |
+|---|---:|---:|---:|---:|
+| Papers reviewed and graded | 20 | 20 | 20 | 20 |
+| **All errors correctly fixed (out of 200)** | **169 (84.5%)** | **129 (64.5%)** | **155 (77.5%)** | **134 (67.0%)** |
+| All errors missed | 30 | 28 | 35 | 46 |
+| All errors flagged with a wrong or missing fix | 1 | 43 | 10 | 20 |
+| **Text errors correctly fixed (out of 24)** | **24** | **17** | **22** | **17** |
+| Text errors missed | 0 | 7 | 2 | 7 |
+| Text errors flagged with a wrong or missing fix | 0 | 0 | 0 | 0 |
+| **Table errors correctly fixed (out of 82)** | **79** | **36** | **69** | **53** |
+| Table errors missed | 2 | 3 | 3 | 9 |
+| Table errors flagged with a wrong or missing fix | 1 | 43 | 10 | 20 |
+| **Graph errors correctly fixed (out of 94)** | **66** | **76** | **64** | **64** |
+| Graph errors missed | 28 | 18 | 30 | 30 |
+| Graph errors flagged with a wrong or missing fix | 0 | 0 | 0 | 0 |
+| Median reviewer time per paper | 161.76 s | 182.52 s | 108.51 s | 86.16 s |
+| Input tokens, including cached input | 21,433,091 | 16,565,626 | 18,115,419 | 10,996,824 |
+| Output tokens | 344,872 | 350,327 | 325,550 | 241,317 |
+| **Total reviewer tokens** | **21,777,963** | **16,915,953** | **18,440,969** | **11,238,141** |

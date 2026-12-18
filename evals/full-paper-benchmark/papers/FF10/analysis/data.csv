@@ -1,0 +1,21 @@
+row,study,tp,fp,fn,tn
+1,Lodde [ 19 ] / 2003 / Italy+Austria,22,2,29,38
+2,Lodde [ 20 ] / 2004 / Italy+Austria,21,5,26,49
+3,Piaton [ 22 ] / 2005 / France,42,4,19,133
+4,Lodde [ 18 ] / 2006 / Italy+Austria,49,9,52,167
+5,Mian [ 21 ] / 2006 / Italy,116,10,182,1578
+6,Hwang [ 15 ] / 2007 / Korea,18,1,11,43
+7,Sng [ 26 ] / 2007 / Singapore,16,1,4,5
+8,Zhao [ 31 ] / 2008 / China,188,13,86,83
+9,Sullivan [ 28 ] / 2009 / USA,5,2,19,72
+10,Ye [ 30 ] / 2011 / China,39,1,21,147
+11,Saeb-Parsy-Aberdeen [ 24 ] / 2012 / UK,15,11,6,85
+12,Saeb-Parsy-Cambridge [ 24 ] / 2012 / UK,10,12,6,38
+13,Son [ 27 ] / 2012 / Korea,25,0,26,37
+14,Li [ 17 ] / 2013 / China,76,6,28,55
+15,Shen [ 25 ] / 2013 / China,28,0,32,62
+16,van Hemel [ 29 ] / 2013 / Netherlands,61,17,57,40
+17,Dimashkieh [ 13 ] / 2013 / USA,15,11,30,734
+18,Piaton [ 23 ] / 2014 / France,85,5,21,50
+19,Li [ 14 ] / 2014 / China,50,1,18,127
+20,Kim [ 16 ] / 2014 / Korea,231,143,148,2563

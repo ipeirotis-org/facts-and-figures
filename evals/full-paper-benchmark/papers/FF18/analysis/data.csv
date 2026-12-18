@@ -1,0 +1,8 @@
+row,study,tp,fp,fn,tn
+1,Raimann / 2011 / Austria USA,80,3,13,24
+2,Silva / 2014 / Brazil,10,7,1,26
+3,Raimann / 2016 / Brazil USA,26,1,1,9
+4,Evans / 2017 / Malawi,105,77,41,519
+5,Silva / 2018 / Angola,18,1,9,58
+6,Evans / 2018 / Malawi,5,7,34,255
+7,Evans / 2020 / Malawi,143,15,339,158

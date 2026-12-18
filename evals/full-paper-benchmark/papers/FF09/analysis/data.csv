@@ -1,0 +1,23 @@
+row,study,tp,fp,fn,tn
+2,Cincin [ 25 ] / Roche,20,6,1,39
+3,Porcel [ 26 ] / Cobas,87,16,8,74
+4,Valdes [ 27 ] / Roche,80,62,14,242
+5,Long [ 29 ] / Biomedica,16,16,4,44
+6,Porcel [ 30 ] / Roche,84,10,6,81
+7,Bayram [ 31 ] / Roche,48,4,3,78
+8,Han [ 32 ] / Roche,81,1,1,157
+9,Liao [ 33 ] / ALPCO,10,1,0,29
+10,Porcel [ 34 ] / Roche,49,5,4,35
+11,Kolditz [ 35 ] / Roche,23,5,2,63
+12,Porcel [ 37 ] / Roche,40,5,4,68
+13,Tomcsanyi [ 38 ] / Roche,14,0,0,14
+15,Marinho [ 28 ] / Advia,33,5,1,38
+16,Long [ 29 ] / Peninsula Laboratories,14,25,6,35
+17,Porcel [ 30 ] / Advia,67,7,23,84
+19,Valdes [ 27 ] / Roche,84,82,10,222
+20,Porcel [ 34 ] / Roche,49,6,4,34
+21,Kolditz [ 35 ] / Roche,22,5,3,63
+22,Bayram [ 31 ] / Roche,48,4,3,78
+24,Marinho [ 28 ] / Advia,33,1,1,42
+25,Gegenhuber [ 36 ] / Abbott,30,3,1,23
+27,Porcel [ 26 ] / BRAHMS,80,15,15,75

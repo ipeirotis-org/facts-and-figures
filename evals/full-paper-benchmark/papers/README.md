@@ -1,0 +1,26 @@
+# Modified papers and original publications
+
+Each case contains a modified paper used for evaluation. The DOI below the authors on the first page of its PDF and at the top of its HTML opens the original publication. The supplied analysis script recomputes numerical results from published study counts.
+
+| Case | Modified paper | Original publication |
+|---|---|---|
+| [FF01](FF01/) | [PDF](FF01/paper.pdf) · [HTML](FF01/paper.html) | [Diagnostic accuracy of the Copenhagen Index in ovarian malignancy: A meta-analysis](https://doi.org/10.1371/journal.pone.0286650) |
+| [FF02](FF02/) | [PDF](FF02/paper.pdf) · [HTML](FF02/paper.html) | [Diagnostic Accuracy of Ber-EP4 for Metastatic Adenocarcinoma in Serous Effusions: A Meta-Analysis](https://doi.org/10.1371/journal.pone.0107741) |
+| [FF03](FF03/) | [PDF](FF03/paper.pdf) · [HTML](FF03/paper.html) | [Meta-Analysis: Diagnostic Accuracy of Anti-Carbamylated Protein Antibody for Rheumatoid Arthritis](https://doi.org/10.1371/journal.pone.0159000) |
+| [FF04](FF04/) | [PDF](FF04/paper.pdf) · [HTML](FF04/paper.html) | [Diagnostic Value of Circulating Chromogranin A for Neuroendocrine Tumors: A Systematic Review and Meta-Analysis](https://doi.org/10.1371/journal.pone.0124884) |
+| [FF05](FF05/) | [PDF](FF05/paper.pdf) · [HTML](FF05/paper.html) | [Diagnostic value of endoscopic ultrasound for insulinoma localization: A systematic review and meta-analysis](https://doi.org/10.1371/journal.pone.0206099) |
+| [FF06](FF06/) | [PDF](FF06/paper.pdf) · [HTML](FF06/paper.html) | [Diagnostic Value of Urinary Kidney Injury Molecule 1 for Acute Kidney Injury: A Meta-Analysis](https://doi.org/10.1371/journal.pone.0084131) |
+| [FF07](FF07/) | [PDF](FF07/paper.pdf) · [HTML](FF07/paper.html) | [Diagnostic Value of the Combination of Golgi Protein 73 and Alpha-Fetoprotein in Hepatocellular Carcinoma: A Meta-Analysis](https://doi.org/10.1371/journal.pone.0140067) |
+| [FF08](FF08/) | [PDF](FF08/paper.pdf) · [HTML](FF08/paper.html) | [Diagnostic value of arterial spin labeling for Alzheimer’s disease: A systematic review and meta-analysis](https://doi.org/10.1371/journal.pone.0311016) |
+| [FF09](FF09/) | [PDF](FF09/paper.pdf) · [HTML](FF09/paper.html) | [Diagnostic Accuracy of Natriuretic Peptides for Heart Failure in Patients with Pleural Effusion: A Systematic Review and Updated Meta-Analysis](https://doi.org/10.1371/journal.pone.0134376) |
+| [FF10](FF10/) | [PDF](FF10/paper.pdf) · [HTML](FF10/paper.html) | [Diagnostic Value of Liquid-Based Cytology in Urothelial Carcinoma Diagnosis: A Systematic Review and Meta-Analysis](https://doi.org/10.1371/journal.pone.0134940) |
+| [FF11](FF11/) | [PDF](FF11/paper.pdf) · [HTML](FF11/paper.html) | [Diagnostic Efficacy of Sentinel Lymph Node Biopsy in Early Oral Squamous Cell Carcinoma: A Meta-Analysis of 66 Studies](https://doi.org/10.1371/journal.pone.0170322) |
+| [FF12](FF12/) | [PDF](FF12/paper.pdf) · [HTML](FF12/paper.html) | [Diagnostic Performance of Fas Ligand mRNA Expression for Acute Rejection after Kidney Transplantation: A Systematic Review and Meta-Analysis](https://doi.org/10.1371/journal.pone.0165628) |
+| [FF13](FF13/) | [PDF](FF13/paper.pdf) · [HTML](FF13/paper.html) | [The diagnostic performance of PET/CT scans for the detection of para-aortic metastatic lymph nodes in patients with cervical cancer: A meta-analysis](https://doi.org/10.1371/journal.pone.0220080) |
+| [FF14](FF14/) | [PDF](FF14/paper.pdf) · [HTML](FF14/paper.html) | [Diagnostic Value of Urine Tissue Inhibitor of Metalloproteinase-2 and Insulin-Like Growth Factor-Binding Protein 7 for Acute Kidney Injury: A Meta-Analysis](https://doi.org/10.1371/journal.pone.0170214) |
+| [FF15](FF15/) | [PDF](FF15/paper.pdf) · [HTML](FF15/paper.html) | [Role of Transthoracic Lung Ultrasonography in the Diagnosis of Pulmonary Embolism: A Systematic Review and Meta-Analysis](https://doi.org/10.1371/journal.pone.0129909) |
+| [FF16](FF16/) | [PDF](FF16/paper.pdf) · [HTML](FF16/paper.html) | [Contrast-enhanced ultrasound for the differential diagnosis of thyroid nodules: An updated meta-analysis with comprehensive heterogeneity analysis](https://doi.org/10.1371/journal.pone.0231775) |
+| [FF17](FF17/) | [PDF](FF17/paper.pdf) · [HTML](FF17/paper.html) | [Combined Application of Gadoxetic Acid Disodium-Enhanced Magnetic Resonance Imaging (MRI) and Diffusion-Weighted Imaging (DWI) in the Diagnosis of Chronic Liver Disease-Induced Hepatocellular Carcinoma: A Meta-Analysis](https://doi.org/10.1371/journal.pone.0144247) |
+| [FF18](FF18/) | [PDF](FF18/paper.pdf) · [HTML](FF18/paper.html) | [Saliva urea nitrogen for detection of kidney disease in adults: A meta-analysis of diagnostic test accuracy](https://doi.org/10.1371/journal.pone.0324251) |
+| [FF19](FF19/) | [PDF](FF19/paper.pdf) · [HTML](FF19/paper.html) | [Performance of Polymerase Chain Reaction Techniques Detecting Perforin in the Diagnosis of Acute Renal Rejection: A Meta-Analysis](https://doi.org/10.1371/journal.pone.0039610) |
+| [FF20](FF20/) | [PDF](FF20/paper.pdf) · [HTML](FF20/paper.html) | [Evaluating the accuracy of a nutritional screening tool for patients with digestive system tumors: A hierarchical Bayesian latent class meta-analysis](https://doi.org/10.1371/journal.pone.0316070) |

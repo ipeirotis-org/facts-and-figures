@@ -1,0 +1,30 @@
+row,study,tp,fp,fn,tn
+1,Diaz-Arias AA - 1993 [10] / Columbia / Cell blocks,85,3,18,126
+2,Illingworth AL - 1994 [11] / UK / Smears,23,0,3,16
+3,Shield PW - 1994 [12] / Australia / Cell blocks,33,0,69,51
+4,Matter Walstra KW - 1996 [13] / Switzerland / Smears,28,0,10,28
+5,Bailey ME - 1996 [14] / America / Cell blocks,11,0,0,21
+6,Jensen ML - 1996 [15] / Denmark / Cell blocks,24,2,10,58
+7,Delahaye M - 1997 [16] / Netherlands / Smears,69,1,19,65
+8,Nagel H - 1998 [17] / Germany / Smears,34,12,8,53
+9,Motherby H - 1999 [18] / Germany / Cell blocks,35,0,10,19
+10,Bjorn Risberg - 2000 [19] / Norway / Cell blocks,16,0,1,12
+11,Dejmek A - 2000 [20] / Sweden / Smears,51,8,2,52
+12,Davidson B - 2001 [21] / Norway / Cell blocks,94,8,4,60
+13,Xiangju Li - 2005 [22] / China / Cell blocks,81,0,36,33
+14,Alaa Afify - 2005 [23] / America / Cell blocks,33,0,6,25
+15,Politi E - 2005 [24] / Greece / Smears,62,0,18,54
+16,Wanxin W - 2005 [25] / China / Cell blocks,47,0,11,22
+17,Dejmek A - 2005 [26] / Sweden / Smears,77,3,8,16
+18,Aerts JG - 2006 [27] / Netherlands / Smears,12,1,0,26
+19,Fang F - 2006 [28] / China / Cell blocks,38,3,5,40
+20,Ueda J - 2006 [1] / Japan / Cell blocks,5,0,8,4
+21,Johanna M - 2007 [29] / Netherlands / Cell blocks,11,0,1,22
+22,Palaoro LA - 2007 [30] / Argentina / Smears,16,1,9,19
+23,Saleh HA - 2009 [31] / America / Cell blocks,34,2,7,41
+24,Bing Liu - 2010 [32] / China / Smears,135,0,15,30
+25,McKnight R - 2010 [33] / America / Cell blocks,29,7,12,34
+26,Su XY - 2011 [34] / China / Cell blocks,42,5,13,33
+27,Mingzhi C- 2011 [35] / China / Cell blocks,23,0,3,4
+28,Arora R - 2011 [36] / India / Cell blocks,49,7,1,43
+29,Yingcheng T - 2012 [37] / China / Cell blocks,28,0,0,44

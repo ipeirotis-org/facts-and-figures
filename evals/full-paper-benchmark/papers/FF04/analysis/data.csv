@@ -1,0 +1,14 @@
+row,study,tp,fp,fn,tn
+1,"Tohmola, N. / 2014 / Finland",21,4,20,22
+2,"Modlin, I. M. / 2013 / USA",26,1,55,93
+3,"Korse, C. M. / 2012 / The Netherlands",193,14,87,268
+4,"Molina, R. / 2011 / Spain",55,0,11,52
+5,"Donica, H. / 2010 / Poland",29,2,12,13
+6,"Belli, S. H. / 2009 / Argentina",110,0,9,39
+7,"Zatelli, M. C. / 2007 / Italy",68,19,13,110
+8,"Campana, D. / 2007 / Italy",145,2,25,46
+9,"Panzuto, F. / 2004 / Italy",57,9,11,15
+10,"Nehar, D. / 2004 / France",82,0,42,50
+11,"Peracchi, M. / 2003 / Italy",56,0,5,50
+12,"Bernini, G. P. / 2001 / Italy",36,0,12,130
+13,"Tomassetti, P. / 2001 / Italy",45,0,35,28
