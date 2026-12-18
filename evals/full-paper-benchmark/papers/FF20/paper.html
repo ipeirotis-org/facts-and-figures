@@ -1,0 +1,1719 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Evaluating the accuracy of a nutritional screening tool for patients with digestive system tumors: A hierarchical Bayesian latent class meta-analysis</title><style>@page{size:A4;margin:18mm}body{font:15px/1.48 Georgia,serif;max-width:800px;margin:2em auto;color:#202124}h1,h2,h3,figcaption,b.label{font-family:Arial,sans-serif}h1{font-size:30px}h3{font-size:19px}a{color:#21536b}figure{margin:16px 0;max-width:100%}img{max-width:100%;height:auto;display:block;margin:6px auto}table{border-collapse:collapse;font:11px/1.23 Arial,sans-serif;max-width:100%}td,th{border-bottom:1px solid #bbb;padding:3px}th{background:#f4f4f4}figcaption{font-size:13px}.ref{margin:5px 0}.notice{color:#555;font-size:12px}.asset{font-size:.8em} @media print{body{font-size:10pt;margin:0}table{font-size:7pt}img{max-height:185mm}thead{display:table-header-group}h2,h3{break-after:avoid}}</style></head><body><header><h1>Evaluating the accuracy of a nutritional screening tool for patients with digestive system tumors: A hierarchical Bayesian latent class meta-analysis</h1><p>Menghao Yang, Na Xiao, Le Tang, Yang Zhang, Yuexiu Wen, Xiuqin Yang</p><p>PLOS ONE · 2024-12-20 · <a href="https://doi.org/10.1371/journal.pone.0316070" title="Original published paper">10.1371/journal.pone.0316070</a></p><p class="notice">Benchmark reading edition. Adapted from the identified open-access publication for evaluation; alterations are not the authors’ statements. The source publication and its authors are not being assessed.</p><details><summary>Affiliations and publication notice</summary>1 School of Nursing Guizhou Medical University, Guiyang, Guizhou, China; 2 Department of General Surgery, The Second Affiliated Hospital of Guizhou Medical University, Kaili City, Qiandongnan Prefecture, Guizhou Province, China; University of Miami Miller School of Medicine: University of Miami School of Medicine, UNITED STATES OF AMERICA<p>This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</p></details></header><h2>Abstract</h2><section class="abstract">
+<section id="sec001" class="sec">
+<h3>Background</h3>
+<p class="p">Cancer, particularly tumors of the digestive system, presents a major global health challenge. The incidence and mortality rates of these cancers are increasing, and many patients face significant nutritional risks, which are often overlooked in clinical practice. This oversight can lead to serious health consequences, underscoring the need for effective nutritional assessment tools to improve clinical outcomes. Although several nutritional risk screening tools exist, their specific utility for patients with gastrointestinal tumors remains unclear. This study aimed to address this gap by systematically evaluating the performance of various nutritional screening tools in this patient population.</p>
+
+</section>
+
+<section id="sec002" class="sec">
+<h3>Methods</h3>
+<p class="p">A systematic search of six databases was conducted to identify studies that met predefined inclusion and exclusion criteria. Diagnostic test metrics such as sensitivity, specificity, and likelihood ratios (positive and negative) were estimated using a hierarchical summary receiver operating characteristic model. This approach was used to compare the accuracy of different nutritional screening scales.</p>
+
+</section>
+
+<section id="sec003" class="sec">
+<h3>Results</h3>
+<p class="p">A total of 33 eligible studies were included in this meta-analysis, assessing six nutritional screening tools: the Malnutrition Universal Screening Tool, Malnutrition Screening Tool, Nutritional Risk Screening 2002, Mini Nutritional Assessment-Short Form, Nutritional Risk Index, and Patient-Generated Subjective Global Assessment. Among these, the Patient-Generated Subjective Global Assessment demonstrated the highest performance, with a sensitivity of 0.911 (95% confidence interval: 0.866–0.942) and a specificity of 0.805 (95% confidence interval: 0.674–0.891), outperforming the other screening tools.</p>
+
+</section>
+
+<section id="sec004" class="sec">
+<h3>Conclusions</h3>
+<p class="p">This study confirms the effectiveness of the Patient-Generated Subjective Global Assessment in identifying malnutrition risk among patients with digestive system tumors. However, as this research focused on a Chinese population, future studies should encompass a broader geographic scope and work toward standardized assessment criteria to enhance the global validation and refinement of nutritional screening tools.</p>
+
+</section>
+
+</section>
+
+<section id="sec005" class="sec">
+<h3>Introduction</h3>
+<p class="p">Cancer is one of the major threats to global health, and governments have made cancer control an important element of their public health strategies [<a href="#pone.0316070.ref001">1</a>]. According to GLOBOCAN cancer data, in 2020, there will be approximately 19.3 million new cancer cases and 10 million cancer deaths worldwide. By 2040, the number of new cancer cases worldwide is expected to increase to 28.4 million, a 47% increase from 2020 [<a href="#pone.0316070.ref002">2</a>,<a href="#pone.0316070.ref003">3</a>]. Among different types of cancers, tumors affecting the digestive system encompass esophageal, stomach, colorectal, pancreatic, and liver cancers. These tumors are highly malignant and are associated with extremely high morbidity and mortality rates, accounting for more than half of the global tumor-related morbidity and mortality. According to the statistical analysis report published by the Journal of Cancer for Clinicians in 2021, three cancers of the digestive system: colorectal, liver, and gastric cancers, ranked second, third, and fourth, respectively, in terms of major global incidence and mortality rates. Yearly, there is a rising occurrence and death rate associated with tumors of the digestive system, posing a significant risk to the population’s life and well-being. They constitute a crucial factor resulting in the death of patients and pose a great challenge to public health [<a href="#pone.0316070.ref004">4</a>,<a href="#pone.0316070.ref005">5</a>].</p>
+
+<p class="p">Nutritional risk is a common but frequently overlooked problem in patients with tumors. Studies have shown that approximately 40%–80% of patients with malignant tumors are at nutritional risk, with approximately 20% of this population dying directly owing to malnutrition [<a href="#pone.0316070.ref006">6</a>]. The European Society for Parenteral Nutrition considers nutritional risks to be existing factors that may adversely affect a patient’s clinical outcome, resulting in an increased risk of infections and complications and prolonged hospitalization [<a href="#pone.0316070.ref007">7</a>]. Patients with tumors are prone to malnutrition due to the disease and the side effects of its treatment, which manifests as loss of appetite, nausea, vomiting, fatigue, pain, and other symptoms [<a href="#pone.0316070.ref008">8</a>]. The incidence of malnutrition is related to the type and location of the tumor and is particularly highest in patients with malignant tumors of the digestive system. Relevant studies have shown that the incidence of malnutrition in patients with malignant tumors of the digestive system accounts for 60% of the incidence of malnutrition in all patients with malignant tumors [<a href="#pone.0316070.ref009">9</a>]. As the disease progresses, prolonged failure to improve the nutritional status of patients with tumors can lead to further deterioration of the disease [<a href="#pone.0316070.ref010">10</a>]. It is now widely accepted that prevention of cancer cachexia is more effective than treatment and that the best management is early detection of malnutrition through nutritional risk screening and timely intervention through nutritional therapy [<a href="#pone.0316070.ref011">11</a>].</p>
+
+<p class="p">Currently, no recognized “gold standard” exists for nutritional risk screening methods. Existing nutritional risk screening methods are widely used in clinical practice. However, they vary in their focus, sensitivity, specificity, and operability [<a href="#pone.0316070.ref012">12</a>,<a href="#pone.0316070.ref013">13</a>]. Traditional nutritional screening assessment methods, such as anthropometric indices, are straightforward to use but may lack reliability and efficiency in quickly measuring patients’ nutritional status [<a href="#pone.0316070.ref014">14</a>]. Several comprehensive nutritional risk screening scales, such as Nutritional Risk Screening 2002 (NRS-2002), Malnutrition Universal Screening Tool (MUST), Mini Nutritional Assessment-Short Form (MNA-SF), Nutritional Risk Index (NRI), and Malnutrition Screening Tool (MST), are presently employed in clinical settings. However, most of these nutritional risk screening scales are universal screening tools that lack customization for specific diseases [<a href="#pone.0316070.ref015">15</a>]. For example, the NRS 2002 is a commonly used nutritional risk screening tool, but it does not consider individual differences between patients with specific types of cancer. The NRS 2002 fails to differentiate between patients with gastric cancer and those with colon cancer, who may have different nutritional challenges and needs. [<a href="#pone.0316070.ref016">16</a>]. Similarly, the MNA-SF is primarily used to assess the nutritional status of older adults and may not accurately reflect nutritional risk in younger patients, whose physiological status and nutritional needs differ significantly from those of older adults [<a href="#pone.0316070.ref017">17</a>]. Additionally, MUST provides a rapid assessment of an individual’s nutritional status but may overlook other nutrition-related indicators that are equally important for patients with cancer [<a href="#pone.0316070.ref018">18</a>]. Therefore, these existing nutritional risk screening scales, while providing some clinical reference, lack specificity for a particular disease or patient group and do not enable a comprehensive assessment of a patient’s nutritional status.</p>
+
+<p class="p">Inclusive assessment tools are essential for evaluating the nutritional status of patients with digestive system tumors, as these malignancies pose unique challenges that complicate nutritional management. In the absence of a universally accepted gold standard for nutritional assessment, applying rigorous statistical methods is crucial for improving diagnostic accuracy. The hierarchical summary receiver operating characteristic (HSROC) model is particularly well-suited for this purpose, as it addresses variations in reference standards and accounts for differences in diagnostic accuracy across studies. This model enables researchers to account for variability in test results, making it a valuable asset in our analysis [<a href="#pone.0316070.ref019">19</a>–<a href="#pone.0316070.ref022">22</a>]. To address these challenges, we performed a hierarchical Bayesian latent class meta-analysis, synthesizing existing literature to systematically compare the efficacy of various nutritional screening tools. This comprehensive analysis specifically examines the validity and applicability of these tools for patients with digestive system tumors. However, it is important to recognize that our findings may be limited by the regional focus of the included studies, predominantly from China, which could affect the generalizability of our conclusions. Our ultimate objective is to improve clinical approaches to nutritional assessment, thereby enhancing patient outcomes and quality of life. By offering a detailed comparison of available screening tools, we aim to inform clinical practice and guide future research in this vital area of patient care</p>
+
+</section>
+
+<section id="sec006" class="sec">
+<h3>Materials and methods</h3>
+<section id="sec007" class="sec">
+<h3>Search strategy and selection criteria</h3>
+<p class="p">PubMed, Embase, Cochrane Database of Controlled Clinical Trials, China Knowledge, and Wanfang and Wikipedia databases were searched to collect diagnostic tests on the accuracy of nutritional screening questionnaires in patients with digestive system tumors. The searches spanned from the inception of the databases to February 29, 2024. The search methodology included a combination of subject terms and free words adapted to the search characteristics of each database. Search terms included “Digestive System Neoplasms [MESH],” “Cancers of the Digestive System,” “Neoplasms of the Digestive System,” “Biliary Tract Neoplasms,” “Gastrointestinal Neoplasms,” “Liver Neoplasms,” “Liver cancer,” “Pancreatic Neoplasms,” &quot;Pancreatic cancer,&quot; &quot;Esophageal Neoplasms,&quot; &quot;Carcinoma of the esophagus,&quot; &quot;Intestinal Neoplasms,&quot; &quot;Colorectal cancer,&quot; &quot;Stomach Neoplasms,&quot; &quot;Gastric cancer,&quot; &quot;Nutrition Assessment,&quot; &quot;Nutritional Assessments,&quot; &quot;Nutritional Risk Screening 2002,&quot; &quot;Patient-generated Subjective Global Assessment,&quot; Universal Malnutrition Screening Tool,&quot; &quot;Malnutrition Screening Tool,&quot; &quot;Mini Nutritional Assessment,&quot; &quot;Mini Nutritional Assessment-Short Form,&quot; &quot;PG-SGA,&quot; &quot;MNA,&quot; &quot;NRS-2002,&quot; &quot;SGA,&quot; &quot;MUST,&quot; &quot;MST,&quot; and &quot;MNA-SF.&quot; Concurrently, the citations of the included papers were searched to gather additional pertinent information.</p>
+
+<p class="p">Following the elimination of duplicate publications, we established logical inclusion and exclusion criteria to assess the remaining studies. Two researchers autonomously evaluated the incorporation and exclusion of each study based on the established criteria. Any disagreements were settled during a consensus meeting. If a unanimous agreement could not be achieved, a third researcher was consulted to settle the matter. The inclusion criteria were as follows: (1) The participants in the study were individuals diagnosed with tumors in the digestive system, such as colorectal cancer, gastric cancer, oesophageal cancer, biliary tract tumors, pancreatic cancer, and hepatocellular carcinoma; it did not matter if they had undergone surgery, chemotherapy, or radiotherapy, or if they had been hospitalized or not. (2) The study was a diagnostic study. (3) The reference standards used in the study included those from the European Society of Clinical Nutrition and Metabolism and the Global Malnutrition Leadership Initiative, as well as subjective global assessment, patient-generated subjective global assessment (PG-SGA), albumin, prealbumin, and objective assessments by other professionals. (4) Nutritional screening tools used in the study included &quot;PG-SGA,&quot; &quot;MNA,&quot; &quot;NRS-2002,&quot; &quot;SGA,&quot; &quot;MUST,&quot; &quot;MST,&quot; and &quot;MNA-SF,&quot; among others. (5) The study included original research that could be obtained directly or indirectly, and the data collected included true positive (TP), false positive (FP), false negative (FN), true negative (TN), and other data. Exclusion criteria: (1) type of study does not meet the definition of a diagnostic study, e.g., case report, review article, non-clinical study, etc.; (2) published in non-English or non-Chinese language: the study has not been published in English or Chinese; (3) full text unavailable: the full text of the study is unavailable for detailed assessment despite reasonable attempts to do so; (4) incomplete or unextractable data, information about the results or methods of the Missing information</p>
+
+</section>
+
+<section id="sec008" class="sec">
+<h3>Data extraction</h3>
+<p class="p">The data extraction process was performed by two researchers who were separately responsible for the data extraction of the included studies. They also conducted a thorough assessment of the quality and similarity of the data collected. Any disagreements that arose were resolved either in consensus meetings or, if necessary, referred to a third party for resolution. The data extractions comprised the following three main components: (1) details pertaining to the original study, including the primary author, publication year, and the author’s country; (2) characteristics of the study, such as sample size, sex distribution, age, disease diagnosis, nutritional screening methods, and standards of reference; and (3) study outcomes, which included TP, FP, FN, and TN.</p>
+
+<p class="p">In analyzing multiple publications of a study, we ensured that data were included only once to prevent any overlap. For the purposes of the survey, we chose datasets with large sample sizes or recently published research. Additionally, we included all instances of the same evaluation instrument cited several times within a single study in our analysis. This approach ensured that we captured all relevant information while avoiding any redundancy.</p>
+
+</section>
+
+<section id="sec009" class="sec">
+<h3>Literature quality assessment and publication bias</h3>
+<p class="p">Literature quality was assessed using the Quality Assessment of Diagnostic Accuracy Studies (QUADAS) checklist, and methodological quality maps and methodological quality map summaries were generated using Review Manager 5.3 software. Furthermore, the presence of publication bias in the included literature was determined by the Deek test of Stata 17.0.</p>
+
+</section>
+
+<section id="sec010" class="sec">
+<h3>Data analysis and statistical methods</h3>
+<p class="p">A series of TP, FP, TN, and FN data were calculated by transforming the results from the included literature into dichotomous variables (risk of being malnourished and risk of not being malnourished). Sensitivity, specificity, positive and negative likelihood ratios, and corresponding 95% confidence intervals (95% CIs) were jointly estimated using the HSROC model. The variability of reference standards between studies is one of the factors due to the lack of a gold standard for evaluating malnutrition. Evidence suggests that ignoring the imperfect nature of reference standards in meta-analyses of screening accuracy may lead to significant bias in the combined estimates [<a href="#pone.0316070.ref023">23</a>]. The traditional Moses-Lenberg approach fails to model appropriately between study variability to account for uncertainty in the estimates [<a href="#pone.0316070.ref024">24</a>]. To address this problem, Rutter and Gatsonis [<a href="#pone.0316070.ref019">19</a>] proposed the HSROC model as a basic framework for meta-analyses of diagnostic tests, which can be fitted by a fully Bayesian approach. Macaskill highlighted [<a href="#pone.0316070.ref025">25</a>] that applying an empirical Bayesian approach to fit the HSROC model yields similar results to the full Bayesian approach because of its simplicity and ease of implementation, which can be used as an alternative method. Moreover, Chu and Cole [<a href="#pone.0316070.ref026">26</a>] have suggested a logarithmic conversion of metrics, such as sensitivity and specificity, to align with the model using a simple linear mixed model approach, which is comparable to Macaskill’s empirical Bayesian method. Building upon Chu and Cole’s [<a href="#pone.0316070.ref026">26</a>] basic linear mixed model approach, Harbord et al. developed the &quot;metandi&quot; package to fit the HRSOC model with a two-level mixed logistic regression model using Stata software. We used the HSROC model to examine the sensitivity, specificity, diagnostic ratio, likelihood ratio (LR)+ and LR- of the combined diagnostic tests. Using this approach, we calculated the corresponding 95% CIs for these metrics. Therefore, we used the HSROC model to jointly estimate the classical metrics of sensitivity, specificity, diagnostic ratio, positive likelihood ratio, and negative likelihood ratio for the combined quantities of diagnostic tests, as well as the corresponding 95% CIs. HSROC curves were plotted over the observed range of FP rates for each method, showing the diagnostic effect at different thresholds of positivity [<a href="#pone.0316070.ref027">27</a>].</p>
+
+<p class="p">LR compared the probability that test results are similar in people with and those without the target disease. For example, LR+ compared the probability of testing positive for malnutrition among malnourished people with the probability of testing positive for malnutrition among non-malnourished people, i.e. (LR+ = TP rate/FP rate). The negative likelihood ratio (LR-) is (LR- = FN rate/TN rate) [<a href="#pone.0316070.ref028">28</a>,<a href="#pone.0316070.ref029">29</a>]. In our report, an important feature of LR is the use of Bayes’ theorem to estimate the post-test probability. First, we evaluated the pre-test probability as 40% and then calculated the pre-test odds ratio by dividing the pre-test probability by (1—pre-test probability). Next, we obtained the post-test odds ratio by multiplying the pre-test odds ratio by the LR, thus calculating the post-test probability as the post-test odds ratio divided by (1 + post-test odds ratio), and we plotted these results in a Fagan plot [<a href="#pone.0316070.ref030">30</a>,<a href="#pone.0316070.ref031">31</a>].</p>
+
+<p class="p">The statistical analyses were conducted using Stata software (version 17.0) and Review Manager 5.3(Stata commands for modeling and analysis are available in <a href="#pone.0316070.s004">S4 File</a>). The meta-analysis was registered on the International Prospective Register of Systematic Reviews (PROSPERO) website with the registration number CRD42024519765. The Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) Statement, which serves as a comprehensive guideline for performing systematic reviews and meta-analyses, was utilized as a point of reference.</p>
+
+</section>
+
+</section>
+
+<section id="sec011" class="sec">
+<h3>Results</h3>
+<section id="sec012" class="sec">
+<h3>Characterization and quality assessment of included studies</h3>
+<p class="p">This meta-analysis included a total of 33 articles that examined six tools for nutritional screening according to the specified criteria (<a href="#pone.0316070.g001">Fig 1</a>). Among them, 8 [<a href="#pone.0316070.ref032">32</a>–<a href="#pone.0316070.ref039">39</a>] articles on MUST included 10 datasets, 3 [<a href="#pone.0316070.ref035">35</a>,<a href="#pone.0316070.ref036">36</a>,<a href="#pone.0316070.ref038">38</a>] on MST had 4 datasets, 30 [<a href="#pone.0316070.ref032">32</a>,<a href="#pone.0316070.ref033">33</a>,<a href="#pone.0316070.ref035">35</a>,<a href="#pone.0316070.ref037">37</a>–<a href="#pone.0316070.ref039">39</a>,<a href="#pone.0316070.ref040">40</a>–<a href="#pone.0316070.ref063">63</a>] on NRS-2002 included 32 datasets, 8 on MNA-SF [<a href="#pone.0316070.ref033">33</a>,<a href="#pone.0316070.ref035">35</a>,<a href="#pone.0316070.ref037">37</a>–<a href="#pone.0316070.ref039">39</a>,<a href="#pone.0316070.ref045">45</a>,<a href="#pone.0316070.ref054">54</a>,<a href="#pone.0316070.ref063">63</a>] included 8 datasets, 6 [<a href="#pone.0316070.ref034">34</a>–<a href="#pone.0316070.ref036">36</a>,<a href="#pone.0316070.ref053">53</a>,<a href="#pone.0316070.ref054">54</a>,<a href="#pone.0316070.ref064">64</a>] on NRI had 8 datasets, and 12 [<a href="#pone.0316070.ref034">34</a>,<a href="#pone.0316070.ref038">38</a>,<a href="#pone.0316070.ref047">47</a>,<a href="#pone.0316070.ref048">48</a>,<a href="#pone.0316070.ref055">55</a>–<a href="#pone.0316070.ref062">62</a>] on PG-SGA had 14 datasets(The study screening process and exclusion reasons are detailed in <a href="#pone.0316070.s001">S1 File</a>). Overall, 33 original articles were included in this study, of which 28 were from mainland China, and the remaining five articles were from Iran, Taiwan, Korea, Brazil, and Turkey. Sample sizes ranged from 45 to 1358, totaling 2223 MUST, 578 MST, 9169 NRS-2002, 2083 MNA-SF, 716 NRI, and 5022 PG-SGA patients. <a href="#pone.0316070.t001">Table 1</a> shows the detailed characteristics of the included studies(Extracted data for meta-analyses are included in <a href="#pone.0316070.s002">S2 File</a>).</p>
+
+<figure id="pone.0316070.g001" class="fig">
+10.1371/journal.pone.0316070.g001
+<b>Fig 1</b> 
+<figcaption class="caption">
+<h3>Flow chart of study selection for inclusion in the meta-analysis.</h3>
+</figcaption>
+
+<img src="figures/journal.pone.0316070.g001.webp" alt="journal.pone.0316070.g001">
+</figure>
+
+<figure id="pone.0316070.t001" class="table-wrap">
+10.1371/journal.pone.0316070.t001
+<b>Table 1</b>  <figcaption class="caption"><h3>Characteristics of included studies.</h3></figcaption>
+
+
+
+<table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Author</th>
+<th>Year</th>
+<th>Country</th>
+<th>Sample size</th>
+<th>Male-female ratio</th>
+<th>Age</th>
+<th>Diagnosis</th>
+<th>Reference standard</th>
+<th>Index test</th>
+<th>TP</th>
+<th>FP</th>
+<th>FN</th>
+<th>TN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>Zibing Wang</b></td>
+<td>2021</td>
+<td>China</td>
+<td>63</td>
+<td>63/0</td>
+<td>62.4 ± 8.2</td>
+<td>Preoperative patient with oesophageal cancer</td>
+<td>PG-SGA (A+B/C)</td>
+<td>NRS-2002≥3</td>
+<td>18</td>
+<td>17</td>
+<td>2</td>
+<td>26</td>
+</tr>
+<tr>
+<td><b>Ting Guo</b></td>
+<td>2015</td>
+<td>China</td>
+<td>100</td>
+<td>57/43</td>
+<td>59.7 ± 11.9</td>
+<td>Patients with colorectal cancer</td>
+<td>PG-SGA (A+B/C)</td>
+<td>NRS-2002≥3</td>
+<td>14</td>
+<td>29</td>
+<td>3</td>
+<td>54</td>
+</tr>
+<tr>
+<td><b>Changli Wang</b></td>
+<td>2021</td>
+<td>China</td>
+<td>265</td>
+<td>158/90</td>
+<td>56.4 ± 11.9</td>
+<td>Patients with gastric carcinoma</td>
+<td>PG-SGA (A+B/C)</td>
+<td>NRS-2002≥3</td>
+<td>105</td>
+<td>48</td>
+<td>9</td>
+<td>86</td>
+</tr>
+<tr>
+<td><b>Daolai Huang</b></td>
+<td>2018</td>
+<td>China</td>
+<td>181</td>
+<td>115/66</td>
+<td>55.29 ± 12.18</td>
+<td>Patients with gastric carcinoma</td>
+<td>PG-SGA (A+B/C)</td>
+<td>NRS-2002≥3</td>
+<td>55</td>
+<td>25</td>
+<td>21</td>
+<td>80</td>
+</tr>
+<tr>
+<td><b>Yuqiang Liu</b></td>
+<td>2017</td>
+<td>China</td>
+<td>99</td>
+<td>52/47</td>
+<td>62.25 ± 9.63</td>
+<td>Patients with digestive system tumors undergoing chemotherapy</td>
+<td>PG-SGA (A/B+C)</td>
+<td>NRS-2002≥3</td>
+<td>35</td>
+<td>2</td>
+<td>15</td>
+<td>47</td>
+</tr>
+<tr>
+<td><b>Weiping Guo</b></td>
+<td>2010</td>
+<td>China</td>
+<td>314</td>
+<td>201/113</td>
+<td>60 (24–94)</td>
+<td>Preoperative patient with gastric cancer</td>
+<td>SGA (A/B+C)</td>
+<td>MUST≥1</td>
+<td>125</td>
+<td>42</td>
+<td>46</td>
+<td>101</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NRS-2002≥3</td>
+<td>148</td>
+<td>37</td>
+<td>23</td>
+<td>106</td>
+</tr>
+<tr>
+<td><b>Ping Liu</b></td>
+<td>2013</td>
+<td>China</td>
+<td>85</td>
+<td>66/14</td>
+<td>55.5 ± 5.70</td>
+<td>Patients with primary liver cancer</td>
+<td>SGA (A/B+C)</td>
+<td>MNA&lt;24</td>
+<td>18</td>
+<td>18</td>
+<td>0</td>
+<td>44</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NRS-2002≥3</td>
+<td>17</td>
+<td>10</td>
+<td>1</td>
+<td>52</td>
+</tr>
+<tr>
+<td><b>Yu Zhou</b></td>
+<td>2017</td>
+<td>China</td>
+<td>196</td>
+<td>138/58</td>
+<td>59.32 ± 11.86</td>
+<td>Inpatient with chemotherapy for gastric cancer</td>
+<td>PG-SGA (A/B+C)</td>
+<td>NRS-2002≥3</td>
+<td>71</td>
+<td>3</td>
+<td>87</td>
+<td>35</td>
+</tr>
+<tr>
+<td><b>Xiaojing Li</b></td>
+<td>2018</td>
+<td>China</td>
+<td>103</td>
+<td>56/47</td>
+<td>54.480 ± 7.953</td>
+<td>Gastric cancer before postoperative chemotherapy</td>
+<td>PG-SGA (≥4)</td>
+<td>abPG-SGA &gt;2</td>
+<td>51</td>
+<td>9</td>
+<td>7</td>
+<td>36</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NRS-2002≥3</td>
+<td>35</td>
+<td>21</td>
+<td>23</td>
+<td>24</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Middle stage of postoperative chemotherapy for gastric cancer</td>
+<td></td>
+<td>abPG-SGA&gt;2</td>
+<td>60</td>
+<td>6</td>
+<td>8</td>
+<td>29</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NRS-2002≥3</td>
+<td>45</td>
+<td>13</td>
+<td>23</td>
+<td>22</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Gastric cancer in the late stage of postoperative chemotherapy</td>
+<td></td>
+<td>abPG-SGA&gt;2</td>
+<td>72</td>
+<td>2</td>
+<td>4</td>
+<td>25</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NRS-2002≥3</td>
+<td>57</td>
+<td>8</td>
+<td>19</td>
+<td>19</td>
+</tr>
+<tr>
+<td><b>Wan Zhou</b></td>
+<td>2015</td>
+<td>China</td>
+<td>150</td>
+<td>U</td>
+<td>58.47 ± 9.57</td>
+<td>Gastrointestinal tumor chemotherapy patients</td>
+<td>PG-SGA (≥4)</td>
+<td>abPG-SGA&gt;2</td>
+<td>75</td>
+<td>1</td>
+<td>6</td>
+<td>68</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NRS-2002≥3</td>
+<td>69</td>
+<td>15</td>
+<td>12</td>
+<td>54</td>
+</tr>
+<tr>
+<td><b>Hai Liang</b></td>
+<td>2020</td>
+<td>China</td>
+<td>392</td>
+<td>248/144</td>
+<td>62.55 ± 11.35</td>
+<td>Inpatients with colorectal cancer</td>
+<td>PG-SGA (≥4)</td>
+<td>NRS-2002≥3</td>
+<td>196</td>
+<td>12</td>
+<td>96</td>
+<td>88</td>
+</tr>
+<tr>
+<td><b>Yage Zhu</b></td>
+<td>2021</td>
+<td>China</td>
+<td>123</td>
+<td>81/34</td>
+<td>51 ± 13</td>
+<td>Inpatient with primary liver cancer</td>
+<td>SGA (A/B+C)</td>
+<td>NRS-2002≥3</td>
+<td>65</td>
+<td>2</td>
+<td>18</td>
+<td>30</td>
+</tr>
+<tr>
+<td><b>Guibin Li</b></td>
+<td>2019</td>
+<td>China</td>
+<td>187</td>
+<td>117/70</td>
+<td>56.96 ± 13.40</td>
+<td>patients with gastric carcinoma</td>
+<td>PG-SGA (≥4)</td>
+<td>NRS-2002≥3</td>
+<td>82</td>
+<td>4</td>
+<td>52</td>
+<td>49</td>
+</tr>
+<tr>
+<td><b>Juntao Chi</b></td>
+<td>2017</td>
+<td>China</td>
+<td>280</td>
+<td>166/114</td>
+<td>62.9 ± 11.9</td>
+<td>Patients undergoing surgery for gastrointestinal tumors</td>
+<td>SGA (A/B+C)</td>
+<td>NRS-2002≥3</td>
+<td>89</td>
+<td>60</td>
+<td>6</td>
+<td>125</td>
+</tr>
+<tr>
+<td><b>Shanjun Tan</b></td>
+<td>2022</td>
+<td>China</td>
+<td>706</td>
+<td>U</td>
+<td>U</td>
+<td>Patients with stomach/colorectal cancer</td>
+<td>SGA (A/B+C)</td>
+<td>NRS-2002≥3</td>
+<td>108</td>
+<td>13</td>
+<td>177</td>
+<td>408</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MNA-SF≤11</td>
+<td>205</td>
+<td>72</td>
+<td>80</td>
+<td>349</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MUST≥1</td>
+<td>182</td>
+<td>46</td>
+<td>103</td>
+<td>375</td>
+</tr>
+<tr>
+<td><b>Elnaz Faramarzi</b></td>
+<td>2012</td>
+<td>Iran</td>
+<td>52</td>
+<td>40/20</td>
+<td>54.1 ± 16.8</td>
+<td>Patients with colorectal cancer</td>
+<td>PG-SGA (A/B+C)</td>
+<td>NRI&lt;100</td>
+<td>18</td>
+<td>10</td>
+<td>9</td>
+<td>15</td>
+</tr>
+<tr>
+<td><b>Mei-Yu Tu</b></td>
+<td>2012</td>
+<td>Taiwan</td>
+<td>48</td>
+<td>25/20</td>
+<td>62.1 ± 11.5</td>
+<td>Patients with colorectal cancer</td>
+<td>SGA (A/B+C)</td>
+<td>NRI&lt;100</td>
+<td>15</td>
+<td>9</td>
+<td>1</td>
+<td>20</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MUST≥1</td>
+<td>15</td>
+<td>5</td>
+<td>1</td>
+<td>24</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>PA≤20 mg/dL</td>
+<td>MUST≥1</td>
+<td>12</td>
+<td>8</td>
+<td>9</td>
+<td>16</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NRI&lt;100</td>
+<td>17</td>
+<td>7</td>
+<td>4</td>
+<td>17</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>SGA (A/B+C)</td>
+<td>13</td>
+<td>3</td>
+<td>8</td>
+<td>21</td>
+</tr>
+<tr>
+<td><b>Seung Wan Ryu</b></td>
+<td>2010</td>
+<td>Korea</td>
+<td>80</td>
+<td>43/37</td>
+<td>58.5 ± 11.9</td>
+<td>Patients with gastric carcinoma</td>
+<td>SGA (A/B+C)</td>
+<td>NRS-2002≥3</td>
+<td>24</td>
+<td>11</td>
+<td>1</td>
+<td>44</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NRI&lt;100</td>
+<td>10</td>
+<td>15</td>
+<td>15</td>
+<td>40</td>
+</tr>
+<tr>
+<td><b>Bingxin Xie</b></td>
+<td>2022</td>
+<td>China</td>
+<td>301</td>
+<td>178/123</td>
+<td>62.78 ± 10.56</td>
+<td>Patients with colorectal cancer undergoing surgery</td>
+<td>SGA (A/B+C)</td>
+<td>NRS-2002≥3</td>
+<td>99</td>
+<td>36</td>
+<td>32</td>
+<td>134</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MNA-SF≤11</td>
+<td>97</td>
+<td>29</td>
+<td>34</td>
+<td>141</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MUST≥1</td>
+<td>96</td>
+<td>41</td>
+<td>35</td>
+<td>129</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MST≥2</td>
+<td>108</td>
+<td>45</td>
+<td>23</td>
+<td>125</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NRI&lt;100</td>
+<td>79</td>
+<td>58</td>
+<td>52</td>
+<td>112</td>
+</tr>
+<tr>
+<td><b>Mariana Abe Vicente</b></td>
+<td>2013</td>
+<td>Brazil</td>
+<td>75</td>
+<td>36/39</td>
+<td>60.2+12.2</td>
+<td>Patients with gastric/colorectal cancer before surgery</td>
+<td>PG-SGA (A/B+C<br></br>)</td>
+<td>NRI&lt;100</td>
+<td>34</td>
+<td>9</td>
+<td>16</td>
+<td>16</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MST≥2</td>
+<td>26</td>
+<td>4</td>
+<td>24</td>
+<td>21</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MUST≥1</td>
+<td>36</td>
+<td>13</td>
+<td>14</td>
+<td>12</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td>62</td>
+<td>28/34</td>
+<td>61.3+11.6</td>
+<td>Patients with gastric/colorectal cancer after surgery</td>
+<td>PG-SGA (A/B+C)</td>
+<td>NRI&lt;100</td>
+<td>7</td>
+<td>8</td>
+<td>6</td>
+<td>41</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MST≥2</td>
+<td>8</td>
+<td>4</td>
+<td>5</td>
+<td>45</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MUST≥1</td>
+<td>11</td>
+<td>13</td>
+<td>2</td>
+<td>36</td>
+</tr>
+<tr>
+<td><b>Taobo Jin</b></td>
+<td>2010</td>
+<td>China</td>
+<td>56</td>
+<td>35/21</td>
+<td>58.1 ± 10.1</td>
+<td>Preoperative patient with gastric cancer</td>
+<td>ALB&lt;35 g/L</td>
+<td>NRS-2002≥3</td>
+<td>13</td>
+<td>6</td>
+<td>3</td>
+<td>34</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NRI&lt;100</td>
+<td>16</td>
+<td>12</td>
+<td>0</td>
+<td>28</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MNA-SF≤11</td>
+<td>12</td>
+<td>26</td>
+<td>4</td>
+<td>14</td>
+</tr>
+<tr>
+<td><b>Yingying Shi</b></td>
+<td>2019</td>
+<td>China</td>
+<td>168</td>
+<td>130/38</td>
+<td>61 (24–84)</td>
+<td>Patients with gastric carcinoma</td>
+<td>ALB≤30 g/L</td>
+<td>NNRS-2002≥3</td>
+<td>5</td>
+<td>77</td>
+<td>0</td>
+<td>86</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>PG-SGA≥4</td>
+<td>5</td>
+<td>124</td>
+<td>0</td>
+<td>39</td>
+</tr>
+<tr>
+<td><b>Hong Ji</b></td>
+<td>2023</td>
+<td>China</td>
+<td>76</td>
+<td>52/24</td>
+<td>54.72 ± 8.13</td>
+<td>Patients with liver cancer</td>
+<td>the ESPEN diagnostic criteria</td>
+<td>NRS-2002≥3</td>
+<td>51</td>
+<td>2</td>
+<td>18</td>
+<td>5</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>PG-SGA (A/B+C)</td>
+<td>64</td>
+<td>1</td>
+<td>5</td>
+<td>6</td>
+</tr>
+<tr>
+<td><b>Li Lin</b></td>
+<td>2018</td>
+<td>China</td>
+<td>680</td>
+<td>384/296</td>
+<td>57.2 ± 9.0</td>
+<td>Patients with digestive system tumors</td>
+<td>ALB≤30 g/L</td>
+<td>NRS-2002≥3</td>
+<td>192</td>
+<td>62</td>
+<td>44</td>
+<td>376</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>PG-SGA≥4</td>
+<td>205</td>
+<td>41</td>
+<td>37</td>
+<td>397</td>
+</tr>
+<tr>
+<td><b>Xi Qiao</b></td>
+<td>2015</td>
+<td>China</td>
+<td>457</td>
+<td>363/105</td>
+<td>59.04 ± 10.1</td>
+<td>Patients with advanced gastric cancer</td>
+<td>BMI &lt;18.5 kg/m<sup>2</sup>/ALB&lt;35 g/L</td>
+<td>NRS-2002≥3</td>
+<td>104</td>
+<td>137</td>
+<td>10</td>
+<td>216</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>PG-SGA (A/B+C)</td>
+<td>108</td>
+<td>248</td>
+<td>6</td>
+<td>105</td>
+</tr>
+<tr>
+<td><b>Bingxin Xie</b></td>
+<td>2022</td>
+<td>China</td>
+<td>280</td>
+<td>164/116</td>
+<td>U</td>
+<td>Patients with colorectal cancer undergoing surgery</td>
+<td>BMI&lt;18.5 kg/m<sup>2</sup>/ALB&lt;35 g/L</td>
+<td>NRS-2002≥3</td>
+<td>35</td>
+<td>81</td>
+<td>12</td>
+<td>152</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MUST≥1</td>
+<td>30</td>
+<td>84</td>
+<td>17</td>
+<td>149</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MNA-SF≤11</td>
+<td>34</td>
+<td>95</td>
+<td>13</td>
+<td>138</td>
+</tr>
+<tr>
+<td><b>Xite Zheng</b></td>
+<td>2024</td>
+<td>China</td>
+<td>1308</td>
+<td>933/375</td>
+<td>60 (52–68)</td>
+<td>Patients with gastric carcinoma</td>
+<td>The fitting Bayesian LCM analysis</td>
+<td>NRS-2002≥3</td>
+<td>646</td>
+<td>38</td>
+<td>348</td>
+<td>276</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>PG-SGA (A/B+C)</td>
+<td>954</td>
+<td>41</td>
+<td>40</td>
+<td>273</td>
+</tr>
+<tr>
+<td><b>Shengqiang Tan</b></td>
+<td>2024</td>
+<td>China</td>
+<td>207</td>
+<td>170/37</td>
+<td>56.6 ± 11.3</td>
+<td>Patients with liver cancer</td>
+<td>The GLIM diagnostic criteria</td>
+<td>NRS-2002≥3</td>
+<td>57</td>
+<td>6</td>
+<td>32</td>
+<td>112</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>PG-SGA≥4</td>
+<td>84</td>
+<td>29</td>
+<td>5</td>
+<td>89</td>
+</tr>
+<tr>
+<td><b>Xiaoli Ruan</b></td>
+<td>2022</td>
+<td>China</td>
+<td>1358</td>
+<td>810/548</td>
+<td>60 (52–67)</td>
+<td>Patients with colorectal cancer</td>
+<td>The fitting Bayesian LCM analysis</td>
+<td>NRS-2002≥3</td>
+<td>486</td>
+<td>60</td>
+<td>274</td>
+<td>538</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>PG-SGA (A/B+C)</td>
+<td>730</td>
+<td>108</td>
+<td>30</td>
+<td>490</td>
+</tr>
+<tr>
+<td><b>Reyyan Yildirim</b></td>
+<td>2020</td>
+<td>Turkey</td>
+<td>140</td>
+<td>100/40</td>
+<td>64.2 ± 11.8</td>
+<td>Patients with gastric undergoing surgery</td>
+<td>The ESPEN diagnostic criteria</td>
+<td>NRS-2002≥3</td>
+<td>23</td>
+<td>53</td>
+<td>6</td>
+<td>58</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MUST≥2</td>
+<td>25</td>
+<td>34</td>
+<td>4</td>
+<td>77</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>SGA (A/B+C)</td>
+<td>19</td>
+<td>40</td>
+<td>10</td>
+<td>71</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MNA-SF≤11</td>
+<td>25</td>
+<td>18</td>
+<td>4</td>
+<td>93</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MST≥2</td>
+<td>25</td>
+<td>67</td>
+<td>4</td>
+<td>44</td>
+</tr>
+<tr>
+<td><b>Dong Yang</b></td>
+<td>2020</td>
+<td>China</td>
+<td>114</td>
+<td>61/53</td>
+<td>57.1 ± 13.2</td>
+<td>Gastric cancer with pyloric obstruction</td>
+<td>BMI≤18.5 kg/m<sup>2</sup>/ALB≤30 g/L</td>
+<td>NRS-2002≥3</td>
+<td>62</td>
+<td>8</td>
+<td>18</td>
+<td>26</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>PG-SGA≥4</td>
+<td>71</td>
+<td>5</td>
+<td>9</td>
+<td>29</td>
+</tr>
+<tr>
+<td><b>Xiao-Jun Ye</b></td>
+<td>2018</td>
+<td>China</td>
+<td>255</td>
+<td>160/95</td>
+<td>76.5 ± 408</td>
+<td>Patients with gastrointestinal tumors</td>
+<td>the ESPEN diagnostic criteria</td>
+<td>NRS-2002≥3</td>
+<td>47</td>
+<td>86</td>
+<td>4</td>
+<td>118</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MUST≥1</td>
+<td>48</td>
+<td>48</td>
+<td>3</td>
+<td>156</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MNA-SF≤11</td>
+<td>48</td>
+<td>74</td>
+<td>3</td>
+<td>130</td>
+</tr>
+<tr>
+<td><b>Qianqian Zhang</b></td>
+<td>2021</td>
+<td>China</td>
+<td>265</td>
+<td>193/72</td>
+<td>70 (66–74)</td>
+<td>Inpatient with gastrointestinal cancer</td>
+<td>ALB≤40 g/L</td>
+<td>NRS-2002≥3</td>
+<td>84</td>
+<td>98</td>
+<td>26</td>
+<td>57</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>MNA-SF≤11</td>
+<td>80</td>
+<td>97</td>
+<td>30</td>
+<td>58</td>
+</tr>
+</tbody>
+</table>
+
+
+<section id="t001fn001" class="fn"><p class="p">MUST, Malnutrition Universal Screening Tool; MST, Malnutrition Screening Tool; NRS-2002, Nutritional Risk Screening 2002; MNA-SF, Mini Nutritional Assessment-Short Form; NRI, Nutritional Risk Index; PG-SGA, Patient-Generated Subjective Global Assessment; ESPEN, European Society for Clinical Nutrition and Metabolism; GLIM, Global Leadership Initiative on Malnutrition; BMI, body mass index; abPG-SGA, Abridged Scored Patient-Generated Subjective Global Assessment; ALB, albumin; SGA, Subjective Global Assessment; TP, true positive; FP, false positive; FN, false negative; TN, true negative</p>
+</section>
+
+
+</figure>
+
+<p class="p">The literature collected in this study was deemed appropriate based on a methodological quality assessment utilizing the QUADAS checklist (<a href="#pone.0316070.g002">Fig 2</a>) (Risk of bias and quality assessment results are provided in <a href="#pone.0316070.s003">S3 File</a>).</p>
+
+<figure id="pone.0316070.g002" class="fig">
+10.1371/journal.pone.0316070.g002
+<b>Fig 2</b> 
+<figcaption class="caption">
+<h3>Risk assessment of included studies using QUADAS.</h3>
+<p class="p">(a) Risk of bias and applicability concerns summary: review authors’ judgments about each domain for each included study. (b) Risk of bias and applicability concerns graph: review authors’ judgments about each domain presented as percentages across included studies.</p>
+
+</figcaption>
+
+<img src="figures/journal.pone.0316070.g002.webp" alt="journal.pone.0316070.g002">
+</figure>
+
+</section>
+
+<section id="sec013" class="sec">
+<h3>Meta-analysis results</h3>
+<p class="p"><a href="#pone.0316070.t002">Table 2</a> displays the combined calculations of sensitivity, specificity, and LR acquired by the HSROC model. The main metrics used to assess the efficacy of the diagnostic tests were sensitivity and specificity. The MUST showed a sensitivity of 0.765 (95% CI: 0.675–0.835) and a specificity of 0.736 (95% CI: 0.665–0.797). The MST had a sensitivity of 0.739 (95% CI: 0.539–0.873) and a specificity of 0.773 (95% CI: 0.524–0.913). NRS-2002 displayed a sensitivity of 0.778 (95% CI: 0.725–0.823) and a specificity of 0.784 (95% CI: 0.721–0.835). MNA-SF demonstrated a sensitivity of 0.806 (95% CI: 0.712–0.875) and a specificity of 0.669 (95% CI: 0.528–0.784). The NRI had a sensitivity of 0.725 (95% CI: 0.553–0.849) and a specificity of 0.692 (95% CI: 0.636–0.744), while the PG-SGA exhibited a sensitivity of 0.911 (95% CI: 0.866–0.942) and a specificity of 0.805 (95% CI: 0.674–0.891). Out of all assessment instruments, the PG-SGA showed the greatest sensitivity and specificity, while the NRI and MNA-SF had the lowest sensitivity and specificity, respectively. The HSROC curves provide a comprehensive representation of the anticipated diagnostic accuracy regarding sensitivity and specificity, as depicted in <a href="#pone.0316070.g003">Fig 3</a>. Sensitivity and specificity for MUST, MST, NRS-2002, MNA-SF, NRI, and PG-SGA are represented in the forest plots across all included studies, as shown in <a href="#pone.0316070.g004">Fig 4</a>.</p>
+
+<figure id="pone.0316070.g003" class="fig">
+10.1371/journal.pone.0316070.g003
+<b>Fig 3</b> 
+<figcaption class="caption">
+<h3>Hierarchical summary receiver operating characteristic (HSROC) curves.</h3>
+<p class="p">(a) MUST. (b) MST. (c) NRS-2002. (d) MNA-SF. (e) NRI. (f) PG-SGA. MUST, Malnutrition Universal Screening Tool; MST, Malnutrition Screening Tool; NRS-2002, Nutritional Risk Screening 2002; MNA-SF, Mini Nutritional Assessment-Short Form; NRI, Nutritional Risk Index; PG-SGA, Patient-Generated Subjective Global Assessment.</p>
+
+</figcaption>
+
+<img src="figures/journal.pone.0316070.g003.webp" alt="journal.pone.0316070.g003">
+</figure>
+
+<figure id="pone.0316070.g004" class="fig">
+10.1371/journal.pone.0316070.g004
+<b>Fig 4</b> 
+<figcaption class="caption">
+<h3>Forest plot for sensitivity and specificity.</h3>
+<p class="p">(a) MUST. (b) MST. (c) MNA-SF. (d) NRI. (e) NRS-2002. (f) PG-SGA. MUST, Malnutrition Universal Screening Tool; MST, Malnutrition Screening Tool; NRS-2002, Nutritional Risk Screening 2002; MNA-SF, Mini Nutritional Assessment-Short Form; NRI, Nutritional Risk Index; PG-SGA, Patient-Generated Subjective Global Assessment.</p>
+
+</figcaption>
+
+<img src="figures/journal.pone.0316070.g004.webp" alt="journal.pone.0316070.g004">
+</figure>
+
+<figure id="pone.0316070.t002" class="table-wrap">
+10.1371/journal.pone.0316070.t002
+<b>Table 2</b>  <figcaption class="caption"><h3>Result of meta-analysis and Bayes analysis.</h3></figcaption>
+
+
+
+<table>
+
+
+
+
+
+
+
+
+
+<thead>
+<tr>
+<th></th>
+<th>MUST</th>
+<th>MST</th>
+<th>NRS-2002</th>
+<th>MNA-SF</th>
+<th>NRI</th>
+<th>PG-SGA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>Sensitivity (95% CI)</b></td>
+<td>0.765 (95% CI: 0.675–0.835)</td>
+<td>0.739 (95% CI: 0.539–0.873)</td>
+<td>0.778 (95% CI: 0.725–0.823)</td>
+<td>0.806 (95% CI: 0.712–0.875)</td>
+<td>0.725 (95% CI: 0.553–0.849)</td>
+<td>0.911 (95% CI: 0.866–0.942)</td>
+</tr>
+<tr>
+<td><b>Specificity (95% CI)</b></td>
+<td>0.736 (95% CI: 0.665–0.797)</td>
+<td>0.773 (95% CI: 0.524–0.913)</td>
+<td>0.784 (95% CI: 0.721–0.835)</td>
+<td>0.669 (95% CI: 0.528–0.784)</td>
+<td>0.692 (95% CI: 0.636–0.744)</td>
+<td>0.805 (95% CI: 0.674–0.891)</td>
+</tr>
+<tr>
+<td><b>DOR (95% CI)</b></td>
+<td>9.074 (95% CI: 5.150–15.987)</td>
+<td>9.640 (95% CI: 4.626–20.088)</td>
+<td>12.686 (95% CI: 9.387–17.145)</td>
+<td>8.399 (95% CI: 3.717–18.978)</td>
+<td>5.948 (95% CI: 2.724–12.988)</td>
+<td>41.987 (95% CI: 18.870–93.424)</td>
+</tr>
+<tr>
+<td><b>LR+(95% CI)</b></td>
+<td>2.901 (95% CI: 2.207–3.812)</td>
+<td>3.251 (95% CI: 1.596–6.625)</td>
+<td>3.596 (95% CI: 2.840–4.555)</td>
+<td>2.433 (95% CI: 1.608–3.680)</td>
+<td>2.360 (95% CI: 1.815–3.068)</td>
+<td>4.66 (95% CI: 2.680–8.108)</td>
+</tr>
+<tr>
+<td><b>LR-(95% CI)</b></td>
+<td>0.320 (95% CI: 0.224–0.456)</td>
+<td>0.337 (95% CI: 0.206–0.551)</td>
+<td>0.283 (95% CI: 0.234–0.343)</td>
+<td>0.290 (95% CI: 0.180–0.466)</td>
+<td>0.400 (95% CI: 0.229–0.687)</td>
+<td>0.111 (95% CI: 0.072–0.171)</td>
+</tr>
+<tr>
+<td><b>1/LR-(95% CI)</b></td>
+<td>3.128 (95% CI: 2.194–4.460)</td>
+<td>2.965 (95% CI: 1.815–4.844)</td>
+<td>3.527 (95% CI: 2.916–4.267)</td>
+<td>3.452 (95% CI: 2.145–5.556)</td>
+<td>2.521 (95% CI: 1.456–4.364)</td>
+<td>9.007 (95% CI: 5.861–13.842)</td>
+</tr>
+</tbody>
+</table>
+
+
+<section id="t002fn001" class="fn"><p class="p">CI, confidence interval; LR+ positive likelihood ratios; LR-, negative likelihood ratios; MUST, Malnutrition Universal Screening Tool; MST, Malnutrition Screening Tool; NRS-2002, Nutritional Risk Screening 2002; MNA-SF, Mini Nutritional Assessment-Short Form; NRI, Nutritional Risk Index; PG-SGA, Patient-Generated Subjective Global Assessment.</p>
+</section>
+
+
+</figure>
+
+<p class="p">The LR+ and LR- with their corresponding CI for various screening tools are as follows: MUST: LR+ of 2.901 (95% CI: 2.207–3.812) and LR- of 0.320 (95% CI: 0.224–0.456); MST: LR+ of 3.251 (95% CI: 1.596–6.625) and LR- of 0.337 (95% CI: 0.206–0.551); NRS-2002: LR+ of 3.596 (95% CI: 2.840–4.555) and LR- of 0.283 (95% CI: 0.234–0.343); MNA-SF: LR+ of 2.433 (95% CI: 1.608–3.680) and LR- of 0.290 (95% CI: 0.180–0.466); NRI: LR+ of 2.360 (95% CI: 1.815–3.068) and LR- of 0.400 (95% CI: 0.229–0.687); PG-SGA: LR+ of 4.66 (95% CI: 2.680–8.108) and LR- of 0.111 (95% CI: 0.072–0.171). Among the evaluation tools, the PG-SGA exhibited the highest LR+ and the lowest LR-, followed by the NRS-2002. On the other hand, the NRI had the lowest LR+ and the highest LR-.</p>
+
+</section>
+
+<section id="sec014" class="sec">
+<h3>Bayesian analysis</h3>
+<p class="p">Based on the analysis of the Fagan plots in <a href="#pone.0316070.g005">Fig 5</a>, we evaluated the initial 40% pretest probability and its resulting post-test probability as follows: 66% post-test probability and 18% negative post-test probability for MUST; 68% post-test probability and 18% negative post-test probability for MST; 71% post-test probability and 16% negative post-test probability for NRS-2002; 62% post-test probability and 16% negative post-test probability for MNA-SF; 61% post-test probability after a positive test result and 21% in a negative scenario for NRI; and 76% post-test probability after a positive test result and 7% in a negative scenario for PG-SGA. This indicates that PG-SGA is the most detailed approach, with a 76% probability after a positive test. In addition, the likelihood of malnutrition decreased in patients who had negative PG-SGA results.</p>
+
+<figure id="pone.0316070.g005" class="fig">
+10.1371/journal.pone.0316070.g005
+<b>Fig 5</b> 
+<figcaption class="caption">
+<h3>Fagan plot analysis.</h3>
+<p class="p">(a) MUST. (b) MUT. (c) NRS-2002. (d) MNA-SF. (e) NRI. (f) PG-SGA. MUST, Malnutrition Universal Screening Tool; MST, Malnutrition Screening Tool; NRS-2002, Nutritional Risk Screening 2002; MNA-SF, Mini Nutritional Assessment-Short Form; NRI, Nutritional Risk Index; PG-SGA, Patient-Generated Subjective Global Assessment.</p>
+
+</figcaption>
+
+<img src="figures/journal.pone.0316070.g005.webp" alt="journal.pone.0316070.g005">
+</figure>
+
+</section>
+
+<section id="sec015" class="sec">
+<h3>Publication bias</h3>
+<p class="p">Deek’s method was used to evaluate publication bias in each study technique. Findings indicated that MUST (P = 0.79), MST (P = 0.59), NRS-2002 (P = 0.58), MNA-SF (P = 0.91), NRI (P = 0.14), and PG-SGA (P = 0.18) exhibited no significant publication bias (P&gt;0.05). This shows that the outcomes of these investigations are not impacted by selective reporting or publication bias (<a href="#pone.0316070.g006">Fig 6</a>).</p>
+
+<figure id="pone.0316070.g006" class="fig">
+10.1371/journal.pone.0316070.g006
+<b>Fig 6</b> 
+<figcaption class="caption">
+<h3>Deeks’ funnel plot.</h3>
+<p class="p">(a) MUST. (b) MST. (c) NRS-2002. (d) MNA-SF. (e) NRI. (f) PG-SGA. MUST, Malnutrition Universal Screening Tool; MST, Malnutrition Screening Tool; NRS-2002, Nutritional Risk Screening 2002; MNA-SF, Mini Nutritional Assessment-Short Form; NRI, Nutritional Risk Index; PG-SGA, Patient-Generated Subjective Global Assessment.</p>
+
+</figcaption>
+
+<img src="figures/journal.pone.0316070.g006.webp" alt="journal.pone.0316070.g006">
+</figure>
+
+</section>
+
+</section>
+
+<section id="sec016" class="sec">
+<h3>Discussion</h3>
+<p class="p">Malignant tumors of the digestive system can severely affect food intake, digestion and nutrient absorption, resulting in people diagnosed with these tumors being more likely to be deficient in nutrients and more susceptible to malnutrition [<a href="#pone.0316070.ref065">65</a>]. Scientific and rational nutritional therapy can improve the nutritional status of patients and increase their tolerance to treatment, and accurate nutritional assessment is the first step in nutritional therapy. Various tools are used in clinical practice to assess nutritional status, each of which is tailored to a specific population and has a different focus and specificity. Accurate assessment of nutritional status is essential to guide interventions and improve the prognosis of patients with gastrointestinal tumors. In this study, we assessed the reliability of nutritional screening techniques in patients with gastrointestinal malignancies using a hierarchical Bayesian latent class meta-analysis. Our data suggest that the PG-SGA tool has the highest sensitivity and specificity and is the most accurate tool for diagnosing malnutrition in this group of patients. The findings further confirm previous studies that have highlighted the accuracy of the PG-SGA tool in identifying malnutrition. [<a href="#pone.0316070.ref066">66</a>,<a href="#pone.0316070.ref067">67</a>]. The PG-SGA is a nutritional risk assessment tool designed by Autry specifically for cancer patients and is an improvement on the SGA. It provides a comprehensive assessment of a patient’s personal satisfaction and nutritional status [<a href="#pone.0316070.ref068">68</a>]. The comprehensive assessment approach of the PG-SGA takes into account a number of aspects, including weight fluctuations, dietary intake, symptoms, functional status, and metabolic needs, in order to measure a patient’s nutritional status. It is a reliable nutritional assessment tool that allows for precise interventions and improves patient recognition of the risk of malnutrition. The Dietitians Association of Australia specifically recommends the use of the PG-SGA Nutritional Risk Screening Scale to assess the nutritional needs of cancer patients undergoing radiotherapy [<a href="#pone.0316070.ref069">69</a>]. The American Dietetic Association has designated the PG-SGA Nutritional Risk Screening Scale as the preferred tool for nutritional risk screening in patients with cancer [<a href="#pone.0316070.ref070">70</a>]. The Chinese Society of Clinical Oncology Expert Consensus on Nutrition Therapy recognizes the PG-SGA Nutritional Risk Screening Scale as a widely used tool for screening nutritional risk in cancer patients [<a href="#pone.0316070.ref071">71</a>]. The revised Abridged Scored Patient-Generated Subjective Global Assessment (abPG-SGA) [<a href="#pone.0316070.ref072">72</a>] is a condensed version of the PG-SGA, designed to reduce the duration of assessment for healthcare practitioners and enhance the efficiency of nutrition screening. Multiple studies have shown that the abPG-SGA has high sensitivity and specificity, demonstrates a strong correlation with the PG-SGA, and is easy to administer. Additionally, it is particularly suitable for assessing the nutritional status of patients undergoing chemotherapy for gastrointestinal tumors [<a href="#pone.0316070.ref048">48</a>,<a href="#pone.0316070.ref049">49</a>]. Contrastingly, the NRI tool is less sensitive. This may be because it relies primarily on biomarkers (e.g., albumin and prealbumin) to assess nutritional status, which may be affected by a variety of factors such as inflammation, liver function, and edema [<a href="#pone.0316070.ref073">73</a>]. Therefore, NRI may not fully reflect the true nutritional status of patients.</p>
+
+<p class="p">Due to the lack of a recognized gold standard, different studies have used different reference standards. This variation has led to different results, thus overestimating or underestimating the accuracy of the tests and contributing to the heterogeneity of some of the results. In our study, there were 5 reference standards for MUST, 3 for MST, 12 for NRS-2002, 5 for MNA-SF, 4 for NRI, and 8 for PG-SGA. Some criteria were considered inappropriate, including serum hepatic protein levels, such as albumin, which, while reflecting disease severity, are not an accurate indicator of nutritional status [<a href="#pone.0316070.ref074">74</a>,<a href="#pone.0316070.ref075">75</a>]. In addition, we examined two articles using Bayesian latency modeling to estimate the occurrence of malnutrition in patients with stomach and intestinal malignancies and the accuracy of nutritional assessment methods [<a href="#pone.0316070.ref059">59</a>,<a href="#pone.0316070.ref060">60</a>]. Bayesian analysis provides a powerful tool that can help clinicians estimate based on screening results. However, whether it can be accurately and effectively used as a criterion for judgment remains to be confirmed by further studies. In this study, we used an appropriate and effective method to model the variability of the reference test and adjust for its limitations. We used the HSROC model to address the problem of reference standard variation across studies. This model can better account for LR and post-test probabilities, thereby improving our understanding of the accuracy of nutritional screening tools.</p>
+
+<p class="p">Although this study provides some valuable insights, it has some limitations. First, various factors, including patient characteristics and the scope of the included studies, may influence the variability of the study results. Particularly, this study focused on literature in mainland China, which may limit the generalizability of the findings. Additionally, it should be specifically emphasized that the results of various studies may be affected by differences in study design, sample characteristics, and study quality, and even though the HSROC modeling approach was used to address heterogeneity, the effect of heterogeneity on the results could not be completely eliminated. Therefore, the dependence on a priori probability and the complexity of the model should be further investigated and improved [<a href="#pone.0316070.ref076">76</a>]. Lian et al [<a href="#pone.0316070.ref077">77</a>] extended the Bayesian HSROC model to propose an NMA method for diagnostic accuracy tests that can handle missing data. The method can incorporate data from multiple design types, considering the presence or absence of a gold standard, heterogeneity between studies, and correlations between diagnostic test accuracy metrics. Additionally, the authors found through simulation studies that this method makes better use of the data and is also more effective than the HSROC Meta-regression [<a href="#pone.0316070.ref078">78</a>] method. However, the model is based on the consistency assumption, which currently cannot resolve inconsistencies between direct evidence, and they have not made this publicly available. Therefore, when interpreting the findings, the possible impact of heterogeneity between studies on the results to ensure the reliability and generalizability of the conclusions should be carefully considered. To further improve the validation and refinement of nutritional screening tools, future studies should include a wider geographic area and explore harmonized assessment criteria to better understand the applicability and validity of nutritional screening tools and provide more practical guidance for clinical practice.</p>
+
+</section>
+
+<section id="sec017" class="sec">
+<h3>Conclusion</h3>
+<p class="p">This meta-analysis evaluated the accuracy of various nutritional screening tools for patients with gastrointestinal tumors, finding that the Patient-Generated Subjective Global Assessment (PG-SGA) exhibits exceptionally high sensitivity and specificity. As a well-established and reliable method, PG-SGA provides a thorough assessment of malnutrition through comprehensive patient evaluation. While other nutritional screening tools have value in specific clinical settings, their effectiveness may vary depending on patient characteristics and clinical requirements. Thus, when selecting an appropriate nutritional screening tool, clinicians should consider these factors along with the specific strengths and limitations of each instrument.</p>
+
+<p class="p">Given the study’s focus on a predominantly Chinese population, future research should aim to encompass a broader geographic scope. This would improve the generalizability of the findings and account for cultural and dietary variations that may influence nutritional risk. Additionally, the development of standardized assessment criteria across studies will help reduce variability and bias, ultimately enhancing the effectiveness of nutritional screening tools in clinical practice.</p>
+
+</section>
+
+<section id="sec018" class="sec">
+<h3>Supporting information</h3>
+<section id="pone.0316070.s001" class="supplementary-material">
+<b>S1 File</b> 
+<figcaption class="caption">
+<h3>Study screening process and exclusion reasons.</h3>
+<p class="p">This file provides a detailed table documenting the inclusion and exclusion of studies during the systematic review, along with the reasons for exclusion.</p>
+
+<p class="p">(DOC)</p>
+
+</figcaption>
+
+</section>
+
+<section id="pone.0316070.s002" class="supplementary-material">
+<b>S2 File</b> 
+<figcaption class="caption">
+<h3>Data extracted from included studies.</h3>
+<p class="p">This file contains the data extracted from the included studies, including study characteristics, diagnostic performance metrics, and other relevant details used in the meta-analyses.</p>
+
+<p class="p">(DOC)</p>
+
+</figcaption>
+
+</section>
+
+<section id="pone.0316070.s003" class="supplementary-material">
+<b>S3 File</b> 
+<figcaption class="caption">
+<h3>Risk of bias and quality assessment (cochrane risk of bias tool).</h3>
+<p class="p">This file presents the results of the risk of bias and quality assessments for the included studies, conducted using standardized evaluation tools.</p>
+
+<p class="p">(DOC)</p>
+
+</figcaption>
+
+</section>
+
+<section id="pone.0316070.s004" class="supplementary-material">
+<b>S4 File</b> 
+<figcaption class="caption">
+<h3>Stata commands used in the analysis.</h3>
+<p class="p">This file provides the Stata commands and scripts used for the hierarchical Bayesian modeling and statistical analyses performed in this study.</p>
+
+<p class="p">(DOC)</p>
+
+</figcaption>
+
+</section>
+
+</section>
+
+<section class="back">
+<section class="ref-list">
+<h3>References</h3>
+<div id="pone.0316070.ref001" class="ref"><b>1</b> Expert consensus on nutritional therapy for patients with malignant tumors. J Clin Oncol. 2012;17(1):59–73.</div>
+
+<div id="pone.0316070.ref002" class="ref"><b>2</b> Chhikara BS, Parang K. Global cancer statistics 2022: the trends projection analysis. Chem Biol [lett.]. 2023;10(1):451.</div>
+
+<div id="pone.0316070.ref003" class="ref"><b>3</b> Sung H, Ferlay J, Siegel RL, Laversanne M, Soerjomataram I, Jemal A, et al. Global cancer statistics 2020: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J Clin. 2021;71(3):209–49. doi: <a href="https://doi.org/10.3322/caac.21660">10.3322/caac.21660</a> 33538338</div>
+
+<div id="pone.0316070.ref004" class="ref"><b>4</b> Xia C, Dong X, Li H, Cao M, Sun D, He S, et al. Cancer statistics in China and United States, 2022: profiles, trends, and determinants. Chin Med J (Engl). 2022;135(5):584–90. doi: <a href="https://doi.org/10.1097/CM9.0000000000002108">10.1097/CM9.0000000000002108</a> 35143424</div>
+
+<div id="pone.0316070.ref005" class="ref"><b>5</b> Liu Z, Li Z, Zang Y, Zhou T, Zhang J, You W, et al. Interpretation of the 2020 global cancer statistics report. Electron J Compr Cancer Ther. 2021;7(2):1–13.</div>
+
+<div id="pone.0316070.ref006" class="ref"><b>6</b> Zhao Y. Constructing a prognostic model for malignant tumor population based on GLIM criteria. Jilin University; 2024.</div>
+
+<div id="pone.0316070.ref007" class="ref"><b>7</b> Cederholm T, Barazzoni R, Austin P, Ballmer P, Biolo G, Bischoff SC, et al. ESPEN guidelines on definitions and terminology of clinical nutrition. Clin Nutr. 2017;36(1):49–64. doi: <a href="https://doi.org/10.1016/j.clnu.2016.09.004">10.1016/j.clnu.2016.09.004</a> 27642056</div>
+
+<div id="pone.0316070.ref008" class="ref"><b>8</b> Song C, Wang K, Guo Z, et al. Nutritional status of Chinese patients with common malignant tumors. Sci China (Life Sci). 2020;50(12):1437–52.</div>
+
+<div id="pone.0316070.ref009" class="ref"><b>9</b> Liang P. Impact of personalized nutritional management on the nutritional status of patients with malignant tumors of the digestive system. Med Theor Pract. 2020;33(5):840–1.</div>
+
+<div id="pone.0316070.ref010" class="ref"><b>10</b> Fearon K, Strasser F, Anker SD, Bosaeus I, Bruera E, Fainsinger RL, et al. Definition and classification of cancer cachexia: an international consensus. Lancet Oncol. 2011;12(5):489–95. doi: <a href="https://doi.org/10.1016/S1470-2045%2810%2970218-7">10.1016/S1470-2045(10)70218-7</a> 21296615</div>
+
+<div id="pone.0316070.ref011" class="ref"><b>11</b> Bosaeus I. Nutritional support in multimodal therapy for cancer cachexia. Support Care Cancer. 2008;16(5):447–51. doi: <a href="https://doi.org/10.1007/s00520-007-0388-7">10.1007/s00520-007-0388-7</a> 18196284</div>
+
+<div id="pone.0316070.ref012" class="ref"><b>12</b> You J. Study on the correlation between preoperative nutritional risk screening score and anastomotic fistula after radical surgery for colon cancer. Kunming Medical University; 2020.</div>
+
+<div id="pone.0316070.ref013" class="ref"><b>13</b> Wand Y, Pan W, Zhang Y. Progress of research on diagnostic criteria for malnutrition in patients with malignant tumors. Chin J Radiat Oncol. 2023;32(5):476–80.</div>
+
+<div id="pone.0316070.ref014" class="ref"><b>14</b> Wang YJ. SGA nutritional screening for the prediction of postoperative complications in colorectal cancer. Hebei North College; 2018.</div>
+
+<div id="pone.0316070.ref015" class="ref"><b>15</b> Yan Z. Progress of research on commonly used nutritional risk screening tools in China and abroad. Gen Nurs Care. 2021;19(18):2488–91.</div>
+
+<div id="pone.0316070.ref016" class="ref"><b>16</b> Xu J, Sun Y. Research progress on screening and assessment tools for malnutrition in adult patients. Gen Pract Nurs. 2023;21(32):4518–21.</div>
+
+<div id="pone.0316070.ref017" class="ref"><b>17</b> Bauer JM, Vogl T, Wicklein S, Trögner J, Mühlberg W, Sieber CC. Comparison of the Mini Nutritional Assessment, Subjective Global Assessment, and Nutritional Risk Screening (NRS 2002) for nutritional screening and assessment in geriatric hospital patients. Z Gerontol Geriatr. 2005;38(5):322–7. doi: <a href="https://doi.org/10.1007/s00391-005-0331-9">10.1007/s00391-005-0331-9</a> 16244816</div>
+
+<div id="pone.0316070.ref018" class="ref"><b>18</b> Wang H, Ju Y, Li Y. Clinical application and problems of malnutrition screening and assessment tools for the elderly. Chin Med J (Engl). 2020;22(11):816–22.</div>
+
+<div id="pone.0316070.ref019" class="ref"><b>19</b> Rutter CM, Gatsonis CA. A hierarchical regression approach to meta-analysis of diagnostic test accuracy evaluations. Stat Med. 2001;20(19):2865–84. doi: <a href="https://doi.org/10.1002/sim.942">10.1002/sim.942</a> 11568945</div>
+
+<div id="pone.0316070.ref020" class="ref"><b>20</b> Wei CH, Shouying ZH, Ying GE, Jie LU, ZHANG J. Comparison between fully Bayesian hierarchical meta-analysis and classical meta-analysis: A Monte Carlo study based on correlation coefficient. Metall Min Ind. 2015; 7:194–202.</div>
+
+<div id="pone.0316070.ref021" class="ref"><b>21</b> Liu Y, Chen Y, Chu H. A unification of models for meta-analysis of diagnostic accuracy studies without a gold standard. Biometrics. 2015;71(2):538–47. doi: <a href="https://doi.org/10.1111/biom.12264">10.1111/biom.12264</a> 25358907</div>
+
+<div id="pone.0316070.ref022" class="ref"><b>22</b> Dendukuri N, Schiller I, Joseph L, Pai M. Bayesian meta-analysis of the accuracy of a test for tuberculous pleuritis in the absence of a gold standard reference. Biometrics. 2012;68(4):1285–93. doi: <a href="https://doi.org/10.1111/j.1541-0420.2012.01773.x">10.1111/j.1541-0420.2012.01773.x</a> 22568612</div>
+
+<div id="pone.0316070.ref023" class="ref"><b>23</b> Liu W, Wu J, Yang Y, et al. Application and SAS implementation of multivariate random effects model in diagnostic test Meta-analysis. Chin J Evid Based Med. 2012;12(2):231–37.</div>
+
+<div id="pone.0316070.ref024" class="ref"><b>24</b> Dinnes J, Mallett S, Hopewell S, Roderick PJ, Deeks JJ. The Moses-Littenberg meta-analytical method generates systematic differences in test accuracy compared to hierarchical meta-analytical models. J Clin Epidemiol. 2016; 80:77–87. doi: <a href="https://doi.org/10.1016/j.jclinepi.2016.07.011">10.1016/j.jclinepi.2016.07.011</a> 27485293</div>
+
+<div id="pone.0316070.ref025" class="ref"><b>25</b> Macaskill P. Empirical Bayes estimates generated in a hierarchical summary ROC analysis agreed closely with those of a full Bayesian analysis. J Clin Epidemiol. 2004;57(9):925–32. doi: <a href="https://doi.org/10.1016/j.jclinepi.2003.12.019">10.1016/j.jclinepi.2003.12.019</a> 15504635</div>
+
+<div id="pone.0316070.ref026" class="ref"><b>26</b> Chu H, Cole SR. Bivariate meta-analysis of sensitivity and specificity with sparse data: a generalized linear mixed model approach. J Clin Epidemiol. 2006;59(12):1331–2; author reply 1332 [author reply] 1332–3. doi: <a href="https://doi.org/10.1016/j.jclinepi.2006.06.011">10.1016/j.jclinepi.2006.06.011</a> 17098577</div>
+
+<div id="pone.0316070.ref027" class="ref"><b>27</b> Zhang TS, Zhong WZ. Application of Meta-DiSc software in meta-analysis of diagnostic tests. Evidence-Based Medicine. 2008; 2:97–100.</div>
+
+<div id="pone.0316070.ref028" class="ref"><b>28</b> Wu D. Clinical thinking and its dynamic characteristics. Chin Electron J Diagn. 2015;3(2):90–7.</div>
+
+<div id="pone.0316070.ref029" class="ref"><b>29</b> Ding F, Wang Q, Meng M. Systematic evaluation of the accuracy of symptoms and signs in diagnosing streptococcal pharyngitis and validation of the Centor score. China otorhinolaryngology-head and neck surgery. 2022;29(3):199–204.</div>
+
+<div id="pone.0316070.ref030" class="ref"><b>30</b> Zhu C, Wang B, Gao Y, Ma X. Prevalence and relationship of malnutrition and distress in patients with Cancer using questionnaires. BMC Cancer. 2018;18(1):1272. doi: <a href="https://doi.org/10.1186/s12885-018-5176-x">10.1186/s12885-018-5176-x</a> 30567507</div>
+
+<div id="pone.0316070.ref031" class="ref"><b>31</b> de Pinho NB, Martucci RB, Rodrigues VD, D’Almeida CA, Thuler LC, Saunders C, et al. Malnutrition associated with nutrition impact symptoms and localization of the disease: results of a multicentric research on oncological nutrition. Clin Nutr. 2019;38(3):1274–9. doi: <a href="https://doi.org/10.1016/j.clnu.2018.05.010">10.1016/j.clnu.2018.05.010</a> 29853223</div>
+
+<div id="pone.0316070.ref032" class="ref"><b>32</b> Guo WP, Chen TF, Au GS, et al. Comparison of different nutritional scoring systems for preoperative nutritional risk assessment in gastric cancer patients. Chin J Gastrointest Surg. 2010;9(2):140–2.</div>
+
+<div id="pone.0316070.ref033" class="ref"><b>33</b> Tan S, Wang J, Zhou F, Tang M, Xu J, Zhang Y, et al. Validation of GLIM malnutrition criteria in cancer patients undergoing major abdominal surgery: A large-scale prospective study. Clin Nutr. 2022;41(3):599–609. doi: <a href="https://doi.org/10.1016/j.clnu.2022.01.010">10.1016/j.clnu.2022.01.010</a> 35124467</div>
+
+<div id="pone.0316070.ref034" class="ref"><b>34</b> Tu MY, Chien TW, Chou MT. Using a nutritional screening tool to evaluate the nutritional status of patients with colorectal cancer. Nutr Cancer. 2012;64(2):323–30. doi: <a href="https://doi.org/10.1080/01635581.2012.650778">10.1080/01635581.2012.650778</a> 22292458</div>
+
+<div id="pone.0316070.ref035" class="ref"><b>35</b> Xie B, Sun Y, Sun J, Deng T, Jin B, Gao J. Applicability of five nutritional screening tools in Chinese patients undergoing colorectal cancer surgery: a cross-sectional study. BMJ Open. 2022;12(5): e057765. doi: <a href="https://doi.org/10.1136/bmjopen-2021-057765">10.1136/bmjopen-2021-057765</a> 35623749</div>
+
+<div id="pone.0316070.ref036" class="ref"><b>36</b> Abe Vicente M, Barão K, Silva TD, Forones NM. What are the most effective methods for assessment of nutritional status in outpatients with gastric and colorectal cancer? Nutr Hosp. 2013;28(3):585–91. doi: <a href="https://doi.org/10.3305/nh.2013.28.3.6413">10.3305/nh.2013.28.3.6413</a> 23848075</div>
+
+<div id="pone.0316070.ref037" class="ref"><b>37</b> Xie B. A study on the applicability of three different nutritional risk screening scales in colorectal cancer surgery patients. China Medical University; 2022.</div>
+
+<div id="pone.0316070.ref038" class="ref"><b>38</b> Yildirim R, Candaş B, Usta MA, Oğuz E, Serdar T, Ali G. Comparison of nutritional screening tools in patients undergoing surgery for gastric cancer. Haseki Tip Bul [Med Bull Haseki]. 2020;58(2):153–61. doi: <a href="https://doi.org/10.4274/haseki.galenos.2020.5779">10.4274/haseki.galenos.2020.5779</a></div>
+
+<div id="pone.0316070.ref039" class="ref"><b>39</b> Ye XJ, Ji YB, Ma BW, Huang DD, Chen WZ, Pan ZY, et al. Comparison of three common nutritional screening tools with the new European Society for Clinical Nutrition and Metabolism (ESPEN) criteria for malnutrition among patients with geriatric gastrointestinal cancer: a prospective study in China. BMJ Open. 2018;8(4):e019750. doi: <a href="https://doi.org/10.1136/bmjopen-2017-019750">10.1136/bmjopen-2017-019750</a> 29654013</div>
+
+<div id="pone.0316070.ref040" class="ref"><b>40</b> Wang Z, Li SZ, Liu HZ, et al. Comparison of preoperative nutritional status and different nutritional screening assessment methods in 63 male oesophageal cancer patients. J Weifang Med Coll. 2021;43(6):459–63.</div>
+
+<div id="pone.0316070.ref041" class="ref"><b>41</b> Guo T. Research on the nutritional status of 100 cases of colorectal/rectal cancer patients. Hebei Medical University; 2015.</div>
+
+<div id="pone.0316070.ref042" class="ref"><b>42</b> Wang C. Correlation study of NRS2002, PG-SGA and clinical nutritional indexes with pathological staging of gastric cancer patients. Guangxi Medical University; 2021.</div>
+
+<div id="pone.0316070.ref043" class="ref"><b>43</b> Huang D. Application of NRS2002, PG-SGA and serum biochemical indexes in perioperative and postoperative complications of gastric cancer patients. Guangxi Medical University; 2018.</div>
+
+<div id="pone.0316070.ref044" class="ref"><b>44</b> Liu YQ. Comparison of NRS-2002 and PG-SGA in chemotherapy patients with advanced primary gastrointestinal tumors. Shanxi Medical University; 2017.</div>
+
+<div id="pone.0316070.ref045" class="ref"><b>45</b> Liu P. Study on the applicability of different nutritional evaluation methods to primary liver cancer patients. Tianjin: Tianjin Medical University; 2013.</div>
+
+<div id="pone.0316070.ref046" class="ref"><b>46</b> Zhou Y. Follow-up study on nutritional status of gastric cancer patients in different treatment stages. Jiangsu: Southeast University; 2017.</div>
+
+<div id="pone.0316070.ref047" class="ref"><b>47</b> Xiaojing LI, Qingrong QU, Weifang HE. Application of modified version of patient subjective holistic assessment scale in nutritional assessment of gastric cancer patients undergoing postoperative concurrent chemotherapy. Chin J Mod Nurs. 2018;24(19):2261–6.</div>
+
+<div id="pone.0316070.ref048" class="ref"><b>48</b> Zhou W, Xu Q, Yan K, et al. Evaluation of the applicability of a modified version of the Patient Self-Assessed Subjective Overall Nutritional Assessment Scale in patients undergoing chemotherapy for gastrointestinal tumors. J Nurs. 2015;30(1):20–2.</div>
+
+<div id="pone.0316070.ref049" class="ref"><b>49</b> Liang H, Wu W, Jia S, et al. Survey on nutritional status and pharmacists’ nutritional intervention in patients hospitalized with colorectal cancer. Pract Drugs Clin. 2020;23(7):632–6.</div>
+
+<div id="pone.0316070.ref050" class="ref"><b>50</b> Zhu Y, Wu Y, Wang J, et al. Comparison of two malnutrition risk screening tools in hospitalized patients with primary liver cancer. Med Rev. 2021;27(8):1616–20.</div>
+
+<div id="pone.0316070.ref051" class="ref"><b>51</b> Li G. Study on the relevance of nutrition-related blood biochemical indexes and anthropometric measurements in nutritional screening and assessment of gastric cancer patients. Guangxi: Guangxi Medical University; 2019.</div>
+
+<div id="pone.0316070.ref052" class="ref"><b>52</b> Chi J, Yin S, Zhu Y, Gao F, Song X, Song Z, et al. A Comparison of the Nutritional Risk Screening 2002 Tool with the Subjective Global Assessment Tool to detect nutritional status in Chinese patients undergoing surgery with gastrointestinal cancer. Gastroenterol Nurs. 2017;40(1):19–25. doi: <a href="https://doi.org/10.1097/SGA.0000000000000157">10.1097/SGA.0000000000000157</a> 28134716</div>
+
+<div id="pone.0316070.ref053" class="ref"><b>53</b> Ryu SW, Kim IH. Comparison of different nutritional assessments in detecting malnutrition among gastric cancer patients. World J Gastroenterol. 2010;16(26):3310–7. doi: <a href="https://doi.org/10.3748/wjg.v16.i26.3310">10.3748/wjg.v16.i26.3310</a> 20614488</div>
+
+<div id="pone.0316070.ref054" class="ref"><b>54</b> Jin T. ESPEN Nutritional Risk Screening (NRS2002) in preoperative gastric cancer patients. Chongqing: Chongqing Medical University; 2010.</div>
+
+<div id="pone.0316070.ref055" class="ref"><b>55</b> Shi Y, Bian X. Comparison of nutritional risk between NRS2002 and PG-SGA preoperative assessment and screening of gastric cancer patients. J Pract Med. 2019;36(6):501–3.</div>
+
+<div id="pone.0316070.ref056" class="ref"><b>56</b> Ji H, Hou J, Meng Y, et al. Analysis of sensitivity, specificity and precision of different nutritional risk screening tools for assessing nutritional status of hepatocellular carcinoma patients. Mod Dig Interv Diagn Treat. 2023; 28:758–61.</div>
+
+<div id="pone.0316070.ref057" class="ref"><b>57</b> Lin L, Zhang J, Xie F, et al. Comparison of patient comprehensive subjective nutritional assessment and nutritional risk screening 2002 in nutritional assessment of digestive system tumor patients. China Food Nutr. 2018;24(3):78–82.</div>
+
+<div id="pone.0316070.ref058" class="ref"><b>58</b> Qiao X. Clinical study on the assessment of nutritional status and quality of life in patients with progressive gastric cancer. Hebei Medical University; 2015.</div>
+
+<div id="pone.0316070.ref059" class="ref"><b>59</b> Zheng X, Ruan X, Wang X, Zhang X, Zang Z, Wang Y, et al. Bayesian diagnostic test evaluation and true prevalence estimation of malnutrition in gastric cancer patients. Clin Nutr ESPEN. 2024; 59:436–43. doi: <a href="https://doi.org/10.1016/j.clnesp.2023.12.019">10.1016/j.clnesp.2023.12.019</a> 38220406</div>
+
+<div id="pone.0316070.ref060" class="ref"><b>60</b> Tan S, Jiang J, Qiu L, Liang Y, Meng J, Tan N, et al. Prevalence of malnutrition in patients with hepatocellular carcinoma: A comparative study of GLIM criteria, NRS2002, and PG-SGA, and identification of independent risk factors. Nutr Cancer. 2024;76(4):335–44. doi: <a href="https://doi.org/10.1080/01635581.2024.2314317">10.1080/01635581.2024.2314317</a> 38379140</div>
+
+<div id="pone.0316070.ref061" class="ref"><b>61</b> Ruan X, Wang X, Zhang Q, Nakyeyune R, Shao Y, Shen Y, et al. The performance of three nutritional tools varied in colorectal cancer patients: a retrospective analysis. J Clin Epidemiol. 2022; 149:12–22. doi: <a href="https://doi.org/10.1016/j.jclinepi.2022.04.026">10.1016/j.jclinepi.2022.04.026</a> 35537604</div>
+
+<div id="pone.0316070.ref062" class="ref"><b>62</b> Yang D, Zheng Z, Zhao Y, Zhang T, Liu Y, Xu X. Patient-generated subjective global assessment versus nutritional risk screening 2002 for gastric cancer in Chinese patients. Future Oncol. 2020;16(3):4475–83. doi: <a href="https://doi.org/10.2217/fon-2019-0539">10.2217/fon-2019-0539</a> 31793364</div>
+
+<div id="pone.0316070.ref063" class="ref"><b>63</b> Zhang Q, Yu S, Li Q, Zhang M, Meng L, Hu S. Preoperative nutritional status in elderly inpatients with gastrointestinal cancer and its linear association with frailty. Nutr Cancer. 2022;74(4):1376–87. doi: <a href="https://doi.org/10.1080/01635581.2021.1955284">10.1080/01635581.2021.1955284</a> 34309475</div>
+
+<div id="pone.0316070.ref064" class="ref"><b>64</b> Faramarzi E, Mahdavi R, Mohammad-Zadeh M, Nasirimotlagh B. Validation of nutritional risk index method against patient-generated subjective global assessment in screening malnutrition in colorectal cancer patients. Chin J Cancer Res. 2013;25(5):544–8. doi: <a href="https://doi.org/10.3978/j.issn.1000-9604.2013.10.04">10.3978/j.issn.1000-9604.2013.10.04</a> 24255578</div>
+
+<div id="pone.0316070.ref065" class="ref"><b>65</b> Chen X, Wang Y, Liu Z, et al. Cross-sectional survey of nutritional risk and malnutrition in patients with digestive malignancies in day wards. Parenter Enter Nutr. 2023;30(5):262–9.</div>
+
+<div id="pone.0316070.ref066" class="ref"><b>66</b> Lu L, Qin K. Survey on nutritional status and nutritional intervention of malignant tumor inpatients in our hospital. China Pharm. 2018;29(10):1416–20.</div>
+
+<div id="pone.0316070.ref067" class="ref"><b>67</b> Sun X, Hu F. Investigation on the application of patient self-assessment-subjective comprehensive rating scale in nutritional screening of patients with gastrointestinal malignancies. China Gen Med. 2014;17(14):1643–5.</div>
+
+<div id="pone.0316070.ref068" class="ref"><b>68</b> Ottery FD. Definition of standardized nutritional assessment and interventional pathways in oncology. Nutrition. 1996;12(1); Suppl:S15–9. doi: <a href="https://doi.org/10.1016/0899-9007%2896%2990011-8">10.1016/0899-9007(96)90011-8</a> 8850213</div>
+
+<div id="pone.0316070.ref069" class="ref"><b>69</b> Caruana L, Nichols L, Lambert K. Malnutrition, symptom burden and predictive validity of the Patient-Generated Subjective Global Assessment in Central Australian haemodialysis patients: A cross sectional study. Nutr Diet. 2022;79(5):555–62. doi: <a href="https://doi.org/10.1111/1747-0080.12763">10.1111/1747-0080.12763</a> 35903960</div>
+
+<div id="pone.0316070.ref070" class="ref"><b>70</b> Deftereos I, Djordjevic A, Carter VM, McNamara J, Yeung JM, Kiss N. Malnutrition screening tools in gastrointestinal cancer: A systematic review of concurrent validity. Surg Oncol. 2021; 38:101627. doi: <a href="https://doi.org/10.1016/j.suronc.2021.101627">10.1016/j.suronc.2021.101627</a> 34303954</div>
+
+<div id="pone.0316070.ref071" class="ref"><b>71</b> Experts Committee on Nutritional Therapy for Cancer Patients of Chinese Society of Clinical Oncology (CSCO). Expert consensus on the nutritional therapy for patients with malignancies. Chin Clin Oncol. 2013;2(3):24. doi: <a href="https://doi.org/10.3978/j.issn.2304-3865.2012.12.04">10.3978/j.issn.2304-3865.2012.12.04</a> 25841680</div>
+
+<div id="pone.0316070.ref072" class="ref"><b>72</b> Gabrielson DK, Scaffidi D, Leung E, Stoyanoff L, Robinson J, Nisenbaum R, et al. Use of an abridged scored Patient-Generated Subjective Global Assessment (abPG-SGA) as a nutritional screening tool for cancer patients in an outpatient setting. Nutr Cancer. 2013;65(2):234–9. doi: <a href="https://doi.org/10.1080/01635581.2013.755554">10.1080/01635581.2013.755554</a> 23441610</div>
+
+<div id="pone.0316070.ref073" class="ref"><b>73</b> Li G, He L, Sun H, et al. Application of nutritional risk index in the assessment of nutritional status and prognosis of gastric cancer patients with pyloric stenosis. Chongqing Med J. 2023;52(12):1845–51.</div>
+
+<div id="pone.0316070.ref074" class="ref"><b>74</b> Zhao X, Dai G, Zong T. Research progress on malnutrition in patients with liver cirrhosis. Adv Clin Med. 2023; 13:3463–8.</div>
+
+<div id="pone.0316070.ref075" class="ref"><b>75</b> Zhang DF, Wang XL. Application and research progress of nutrition-related indexes in hepatocellular carcinoma patients. Adv Clin Med. 2022; 12:4005–12.</div>
+
+<div id="pone.0316070.ref076" class="ref"><b>76</b> Zhang TS, Xiong X. Application of HSROC model in diagnostic test meta-analysis and Stata implementation. Evid Based Med. 2012;12(4):241–3.</div>
+
+<div id="pone.0316070.ref077" class="ref"><b>77</b> Lian Q, Hodges JS, Chu H. A Bayesian hierarchical summary receiver operating characteristic model for network meta-analysis of diagnostic tests. J Am Stat Assoc. 2019;114(527):949–61. doi: <a href="https://doi.org/10.1080/01621459.2018.1476239">10.1080/01621459.2018.1476239</a> 31777410</div>
+
+<div id="pone.0316070.ref078" class="ref"><b>78</b> Wei CH, Shouying ZH, Ying GE, Jie LU, ZHANG J. (2015). Comparison between fully Bayesian hierarchical meta-analysis and classical meta-analysis: A Monte Carlo study based on correlation coefficient. Metallurgical &amp; Mining Industry. 2015; 7:194–202. </div>
+
+</section>
+
+</section>
+<footer>
+<section id="coi001" class="fn">
+<p class="p">The authors assert that there are no conflicts of interest in the conduct of this study.</p>
+
+</section>
+
+* E-mail: 3129863401@qq.com
+
+
+
+the Science and Technology Fund Project of the Health and Wellness Commission of Guizhou Province, China
+
+gzwkj2024-266
+
+Wen Yuexiu
+
+
+This study received funding from the Science and Technology Fund Project of the Health and Wellness Commission of Guizhou Province, China, under Project No. [gzwkj2024-266]. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+
+
+
+
+
+
+Data Availability
+All relevant data for this study are publicly available from the Dryad repository (<a href="https://doi.org/10.5061/dryad.4mw6m90m8">https://doi.org/10.5061/dryad.4mw6m90m8</a>).
+
+</footer></body></html>

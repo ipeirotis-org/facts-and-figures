@@ -1,0 +1,4 @@
+Diagnostic Value of the Combination of Golgi Protein 73 and Alpha-Fetoprotein in Hepatocellular Carcinoma: A Meta-Analysis
+10.1371/journal.pone.0140067
+Source: https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0140067&type=manuscript
+Published input: Table 1, group 1. The four unmodified study-level counts were transcribed directly from the author table; these are aggregate observations, not individual patient records. See paper for study design and eligibility. analysis.py is an independent offline reconstruction, not the authors’ original software. It implements standard diagnostic measures with a continuity correction for odds/likelihood ratios only when a fourfold cell is zero.

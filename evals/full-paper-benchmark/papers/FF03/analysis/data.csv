@@ -1,0 +1,8 @@
+row,study,tp,fp,fn,tn
+1,Shi et al. [ 11 ] / FCS / IgG,250,9,307,296
+2,Montes et al. [ 15 ] / FCS / IgG,188,10,332,198
+3,Challener et al. [ 16 ] / FCS / IgG,81,3,131,62
+4,Brink et al. [ 17 ] / FCS / IgG,81,7,111,190
+5,Janssen et al. [ 18 ] / FCS / IgG,41,10,45,261
+6,Alessandri et al. [ 19 ] / FCS / IgG,29,14,34,183
+7,Verheul et al. [ 20 ] / FCS / IgG,121,10,147,314

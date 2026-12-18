@@ -1,0 +1,11 @@
+row,study,tp,fp,fn,tn
+1,"Hoste[ 12 ],2014 / Instantly when enrolled / NephroCheck Test",54,43,7,49
+2,"Wetz[ 13 ],2015 / 8 am on the first postoperative day / NephroCheck Test",8,1,8,25
+3,"Meersch[ 14 ],2014 / First 24 hours following surgery / NephroCheck Test",24,5,2,19
+4,"Meersch[ 15 ],2014 / 4 hours after surgery / NephroCheck Test",10,9,2,30
+5,"Bihorac[ 16 ],2014 / Instantly when enrolled / NephroCheck Test",65,182,6,155
+6,"Pilarczyk[ 17 ],2015 / 1 day after surgery / NephroCheck Test",5,10,1,44
+7,"Dusse[ 18 ],2016 / Day 1 after TAVI / NephroCheck Test",8,3,0,29
+8,"Kimmel[ 19 ],2016 / Within 27 hours after enrollment / NephroCheck Test",35,118,11,134
+9,"Gunnerson[ 20 ],2016 / Within 12 hours / NephroCheck Test",31,173,4,167
+10,"Honore[ 21 ],2016 / Within 12 hours / NephroCheck Test",31,48,9,144
